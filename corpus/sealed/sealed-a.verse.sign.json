@@ -1,0 +1,267 @@
+{
+  "play": "sealed-a",
+  "rawByteLength": 324,
+  "canonicalByteLength": 179,
+  "sha256": "974b71ebee368fa0673a8d85df0686fa004eb8054f35418d87acea549bd77ba8",
+  "sceneOrder": [
+    1,
+    2
+  ],
+  "lineCount": 9,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 1,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "开场：二人立于庭中"
+    },
+    {
+      "line": 1,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "沈砚先引一句"
+    },
+    {
+      "line": 2,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "柳三接一句"
+    },
+    {
+      "line": 3,
+      "sceneId": 1,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "沈砚合念上句"
+    },
+    {
+      "line": 4,
+      "sceneId": 1,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "柳三合念下句"
+    },
+    {
+      "line": 5,
+      "sceneId": 1,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "二人同收此尾"
+    },
+    {
+      "line": 6,
+      "sceneId": 2,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "换人：程七代柳三"
+    },
+    {
+      "line": 7,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "程七续领此角"
+    },
+    {
+      "line": 8,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "沈砚收场"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 1,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "开场：二人立于庭中"
+        }
+      ]
+    },
+    {
+      "sceneId": 2,
+      "sceneIndex": 1,
+      "lines": [
+        {
+          "line": 6,
+          "text": "换人：程七代柳三"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 1,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "沈砚先引一句"
+        },
+        {
+          "sceneId": 1,
+          "line": 3,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "沈砚合念上句"
+        },
+        {
+          "sceneId": 1,
+          "line": 5,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "二人同收此尾"
+        },
+        {
+          "sceneId": 2,
+          "line": 8,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "沈砚收场"
+        }
+      ],
+      "fullText": "沈砚先引一句\n沈砚合念上句\n二人同收此尾\n沈砚收场",
+      "sceneRange": [
+        {
+          "sceneId": 1,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "沈砚先引一句"
+        },
+        {
+          "sceneId": 1,
+          "line": 3,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "沈砚合念上句"
+        },
+        {
+          "sceneId": 1,
+          "line": 5,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "二人同收此尾"
+        },
+        {
+          "sceneId": 2,
+          "line": 8,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "沈砚收场"
+        }
+      ],
+      "sceneRangeText": "沈砚先引一句\n沈砚合念上句\n二人同收此尾\n沈砚收场"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 1,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "柳三接一句"
+        },
+        {
+          "sceneId": 1,
+          "line": 4,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "柳三合念下句"
+        },
+        {
+          "sceneId": 1,
+          "line": 5,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "二人同收此尾"
+        }
+      ],
+      "fullText": "柳三接一句\n柳三合念下句\n二人同收此尾",
+      "sceneRange": [
+        {
+          "sceneId": 1,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "柳三接一句"
+        },
+        {
+          "sceneId": 1,
+          "line": 4,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "柳三合念下句"
+        },
+        {
+          "sceneId": 1,
+          "line": 5,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "二人同收此尾"
+        }
+      ],
+      "sceneRangeText": "柳三接一句\n柳三合念下句\n二人同收此尾"
+    },
+    "白露": {
+      "full": [],
+      "fullText": "",
+      "sceneRange": [],
+      "sceneRangeText": ""
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 2,
+          "line": 7,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "程七续领此角"
+        }
+      ],
+      "fullText": "程七续领此角",
+      "sceneRange": [
+        {
+          "sceneId": 2,
+          "line": 7,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "程七续领此角"
+        }
+      ],
+      "sceneRangeText": "程七续领此角"
+    }
+  }
+}

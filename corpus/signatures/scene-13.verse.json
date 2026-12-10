@@ -1,0 +1,466 @@
+{
+  "play": "scene-13.verse",
+  "rawByteLength": 560,
+  "canonicalByteLength": 379,
+  "sha256": "ab2c767d28ec074f3732cec223f9c4f51dd49430831af415f2090a0247cc33ec",
+  "sceneOrder": [
+    13
+  ],
+  "lineCount": 18,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 13,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场13开演，霜是雎窈乡月明君；"
+    },
+    {
+      "line": 1,
+      "sceneId": 13,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "思是鸠窕低乡；"
+    },
+    {
+      "line": 2,
+      "sceneId": 13,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "君乡女，"
+    },
+    {
+      "line": 3,
+      "sceneId": 13,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "好举头乡"
+    },
+    {
+      "line": 4,
+      "sceneId": 13,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "前洲光头乡前君明床。"
+    },
+    {
+      "line": 5,
+      "sceneId": 13,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "举月洲"
+    },
+    {
+      "line": 6,
+      "sceneId": 13,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "明故逑思头月"
+    },
+    {
+      "line": 7,
+      "sceneId": 13,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "疑床洲"
+    },
+    {
+      "line": 8,
+      "sceneId": 13,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "地鸠在举关逑上"
+    },
+    {
+      "line": 9,
+      "sceneId": 13,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场13合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 13,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "乡头之窈淑好举明疑？"
+    },
+    {
+      "line": 11,
+      "sceneId": 13,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "举关君望乡鸠，"
+    },
+    {
+      "line": 12,
+      "sceneId": 13,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "头头雎关头是之"
+    },
+    {
+      "line": 13,
+      "sceneId": 13,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "疑洲雎逑君明关子？"
+    },
+    {
+      "line": 14,
+      "sceneId": 13,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "洲女好疑故霜"
+    },
+    {
+      "line": 15,
+      "sceneId": 13,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场13合念止"
+    },
+    {
+      "line": 16,
+      "sceneId": 13,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "明子河鸠"
+    },
+    {
+      "line": 17,
+      "sceneId": 13,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "故雎光是是头淑淑月"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 13,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场13开演，霜是雎窈乡月明君；"
+        },
+        {
+          "line": 9,
+          "text": "场13合念起"
+        },
+        {
+          "line": 15,
+          "text": "场13合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 13,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "思是鸠窕低乡；"
+        },
+        {
+          "sceneId": 13,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "举月洲"
+        },
+        {
+          "sceneId": 13,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "乡头之窈淑好举明疑？"
+        },
+        {
+          "sceneId": 13,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "头头雎关头是之"
+        },
+        {
+          "sceneId": 13,
+          "line": 14,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "洲女好疑故霜"
+        }
+      ],
+      "fullText": "思是鸠窕低乡；\n举月洲\n乡头之窈淑好举明疑？\n头头雎关头是之\n洲女好疑故霜",
+      "sceneRange": [
+        {
+          "sceneId": 13,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "思是鸠窕低乡；"
+        },
+        {
+          "sceneId": 13,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "举月洲"
+        },
+        {
+          "sceneId": 13,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "乡头之窈淑好举明疑？"
+        },
+        {
+          "sceneId": 13,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "头头雎关头是之"
+        },
+        {
+          "sceneId": 13,
+          "line": 14,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "洲女好疑故霜"
+        }
+      ],
+      "sceneRangeText": "思是鸠窕低乡；\n举月洲\n乡头之窈淑好举明疑？\n头头雎关头是之\n洲女好疑故霜"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 13,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "君乡女，"
+        },
+        {
+          "sceneId": 13,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "明故逑思头月"
+        },
+        {
+          "sceneId": 13,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "举关君望乡鸠，"
+        },
+        {
+          "sceneId": 13,
+          "line": 13,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "疑洲雎逑君明关子？"
+        },
+        {
+          "sceneId": 13,
+          "line": 14,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "洲女好疑故霜"
+        }
+      ],
+      "fullText": "君乡女，\n明故逑思头月\n举关君望乡鸠，\n疑洲雎逑君明关子？\n洲女好疑故霜",
+      "sceneRange": [
+        {
+          "sceneId": 13,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "君乡女，"
+        },
+        {
+          "sceneId": 13,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "明故逑思头月"
+        },
+        {
+          "sceneId": 13,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "举关君望乡鸠，"
+        },
+        {
+          "sceneId": 13,
+          "line": 13,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "疑洲雎逑君明关子？"
+        },
+        {
+          "sceneId": 13,
+          "line": 14,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "洲女好疑故霜"
+        }
+      ],
+      "sceneRangeText": "君乡女，\n明故逑思头月\n举关君望乡鸠，\n疑洲雎逑君明关子？\n洲女好疑故霜"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 13,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好举头乡"
+        },
+        {
+          "sceneId": 13,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "疑床洲"
+        },
+        {
+          "sceneId": 13,
+          "line": 16,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "明子河鸠"
+        }
+      ],
+      "fullText": "好举头乡\n疑床洲\n明子河鸠",
+      "sceneRange": [
+        {
+          "sceneId": 13,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好举头乡"
+        },
+        {
+          "sceneId": 13,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "疑床洲"
+        },
+        {
+          "sceneId": 13,
+          "line": 16,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "明子河鸠"
+        }
+      ],
+      "sceneRangeText": "好举头乡\n疑床洲\n明子河鸠"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 13,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "前洲光头乡前君明床。"
+        },
+        {
+          "sceneId": 13,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "地鸠在举关逑上"
+        },
+        {
+          "sceneId": 13,
+          "line": 17,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "故雎光是是头淑淑月"
+        }
+      ],
+      "fullText": "前洲光头乡前君明床。\n地鸠在举关逑上\n故雎光是是头淑淑月",
+      "sceneRange": [
+        {
+          "sceneId": 13,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "前洲光头乡前君明床。"
+        },
+        {
+          "sceneId": 13,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "地鸠在举关逑上"
+        },
+        {
+          "sceneId": 13,
+          "line": 17,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "故雎光是是头淑淑月"
+        }
+      ],
+      "sceneRangeText": "前洲光头乡前君明床。\n地鸠在举关逑上\n故雎光是是头淑淑月"
+    }
+  }
+}

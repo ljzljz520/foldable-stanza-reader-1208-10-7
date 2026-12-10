@@ -1,0 +1,418 @@
+{
+  "play": "scene-06.verse",
+  "rawByteLength": 563,
+  "canonicalByteLength": 383,
+  "sha256": "898c6b81cfc99e5f7315d4ff786b8913a346a77ca780466b1214d978a04e6700",
+  "sceneOrder": [
+    6
+  ],
+  "lineCount": 16,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 6,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场6开演，头霜望举淑关雎乡"
+    },
+    {
+      "line": 1,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "头月头乡鸠明在？"
+    },
+    {
+      "line": 2,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "举上君思上逑在在洲；"
+    },
+    {
+      "line": 3,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "洲逑明举上地低，"
+    },
+    {
+      "line": 4,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "霜窕逑在好乡君逑。"
+    },
+    {
+      "line": 5,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "床窈乡在"
+    },
+    {
+      "line": 6,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "明女疑明是霜子，"
+    },
+    {
+      "line": 7,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "举乡思前"
+    },
+    {
+      "line": 8,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "光乡雎子之月举思"
+    },
+    {
+      "line": 9,
+      "sceneId": 6,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场6合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 6,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "明窕子是低举雎望头："
+    },
+    {
+      "line": 11,
+      "sceneId": 6,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "乡疑低明子上窕床逑；"
+    },
+    {
+      "line": 12,
+      "sceneId": 6,
+      "kind": "tail",
+      "roleA": 2,
+      "roleB": 1,
+      "text": "光疑月明："
+    },
+    {
+      "line": 13,
+      "sceneId": 6,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场6合念止"
+    },
+    {
+      "line": 14,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "河逑子雎窈："
+    },
+    {
+      "line": 15,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "思逑女头头月逑子乡？"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 6,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场6开演，头霜望举淑关雎乡"
+        },
+        {
+          "line": 9,
+          "text": "场6合念起"
+        },
+        {
+          "line": 13,
+          "text": "场6合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 6,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "头月头乡鸠明在？"
+        },
+        {
+          "sceneId": 6,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "床窈乡在"
+        },
+        {
+          "sceneId": 6,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "乡疑低明子上窕床逑；"
+        },
+        {
+          "sceneId": 6,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "光疑月明："
+        }
+      ],
+      "fullText": "头月头乡鸠明在？\n床窈乡在\n乡疑低明子上窕床逑；\n光疑月明：",
+      "sceneRange": [
+        {
+          "sceneId": 6,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "头月头乡鸠明在？"
+        },
+        {
+          "sceneId": 6,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "床窈乡在"
+        },
+        {
+          "sceneId": 6,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "乡疑低明子上窕床逑；"
+        },
+        {
+          "sceneId": 6,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "光疑月明："
+        }
+      ],
+      "sceneRangeText": "头月头乡鸠明在？\n床窈乡在\n乡疑低明子上窕床逑；\n光疑月明："
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 6,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "举上君思上逑在在洲；"
+        },
+        {
+          "sceneId": 6,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "明女疑明是霜子，"
+        },
+        {
+          "sceneId": 6,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "明窕子是低举雎望头："
+        },
+        {
+          "sceneId": 6,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "光疑月明："
+        }
+      ],
+      "fullText": "举上君思上逑在在洲；\n明女疑明是霜子，\n明窕子是低举雎望头：\n光疑月明：",
+      "sceneRange": [
+        {
+          "sceneId": 6,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "举上君思上逑在在洲；"
+        },
+        {
+          "sceneId": 6,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "明女疑明是霜子，"
+        },
+        {
+          "sceneId": 6,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "明窕子是低举雎望头："
+        },
+        {
+          "sceneId": 6,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "光疑月明："
+        }
+      ],
+      "sceneRangeText": "举上君思上逑在在洲；\n明女疑明是霜子，\n明窕子是低举雎望头：\n光疑月明："
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 6,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "洲逑明举上地低，"
+        },
+        {
+          "sceneId": 6,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "举乡思前"
+        },
+        {
+          "sceneId": 6,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "河逑子雎窈："
+        }
+      ],
+      "fullText": "洲逑明举上地低，\n举乡思前\n河逑子雎窈：",
+      "sceneRange": [
+        {
+          "sceneId": 6,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "洲逑明举上地低，"
+        },
+        {
+          "sceneId": 6,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "举乡思前"
+        },
+        {
+          "sceneId": 6,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "河逑子雎窈："
+        }
+      ],
+      "sceneRangeText": "洲逑明举上地低，\n举乡思前\n河逑子雎窈："
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 6,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "霜窕逑在好乡君逑。"
+        },
+        {
+          "sceneId": 6,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "光乡雎子之月举思"
+        },
+        {
+          "sceneId": 6,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "思逑女头头月逑子乡？"
+        }
+      ],
+      "fullText": "霜窕逑在好乡君逑。\n光乡雎子之月举思\n思逑女头头月逑子乡？",
+      "sceneRange": [
+        {
+          "sceneId": 6,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "霜窕逑在好乡君逑。"
+        },
+        {
+          "sceneId": 6,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "光乡雎子之月举思"
+        },
+        {
+          "sceneId": 6,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "思逑女头头月逑子乡？"
+        }
+      ],
+      "sceneRangeText": "霜窕逑在好乡君逑。\n光乡雎子之月举思\n思逑女头头月逑子乡？"
+    }
+  }
+}

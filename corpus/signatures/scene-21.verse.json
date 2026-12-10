@@ -1,0 +1,442 @@
+{
+  "play": "scene-21.verse",
+  "rawByteLength": 514,
+  "canonicalByteLength": 333,
+  "sha256": "617f434d7078877bd708e5a2d57d0c5cc250fa94afe1a17c7a3101f003381271",
+  "sceneOrder": [
+    21
+  ],
+  "lineCount": 17,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 21,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场21开演，子望之河好前头河女："
+    },
+    {
+      "line": 1,
+      "sceneId": 21,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "洲举故，"
+    },
+    {
+      "line": 2,
+      "sceneId": 21,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "淑前好光明"
+    },
+    {
+      "line": 3,
+      "sceneId": 21,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "关河望洲"
+    },
+    {
+      "line": 4,
+      "sceneId": 21,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "上望低雎头雎地床头"
+    },
+    {
+      "line": 5,
+      "sceneId": 21,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "低地故，"
+    },
+    {
+      "line": 6,
+      "sceneId": 21,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "前鸠思君："
+    },
+    {
+      "line": 7,
+      "sceneId": 21,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "窈鸠乡"
+    },
+    {
+      "line": 8,
+      "sceneId": 21,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "女在头思"
+    },
+    {
+      "line": 9,
+      "sceneId": 21,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场21合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 21,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "之女月举故洲明君望！"
+    },
+    {
+      "line": 11,
+      "sceneId": 21,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "好故月明"
+    },
+    {
+      "line": 12,
+      "sceneId": 21,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "明君低乡乡乡地关。"
+    },
+    {
+      "line": 13,
+      "sceneId": 21,
+      "kind": "tail",
+      "roleA": 2,
+      "roleB": 1,
+      "text": "明关君"
+    },
+    {
+      "line": 14,
+      "sceneId": 21,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场21合念止"
+    },
+    {
+      "line": 15,
+      "sceneId": 21,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "前河女霜月思头思，"
+    },
+    {
+      "line": 16,
+      "sceneId": 21,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "思霜床地洲光，"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 21,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场21开演，子望之河好前头河女："
+        },
+        {
+          "line": 9,
+          "text": "场21合念起"
+        },
+        {
+          "line": 14,
+          "text": "场21合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 21,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "洲举故，"
+        },
+        {
+          "sceneId": 21,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "低地故，"
+        },
+        {
+          "sceneId": 21,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "好故月明"
+        },
+        {
+          "sceneId": 21,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "明关君"
+        }
+      ],
+      "fullText": "洲举故，\n低地故，\n好故月明\n明关君",
+      "sceneRange": [
+        {
+          "sceneId": 21,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "洲举故，"
+        },
+        {
+          "sceneId": 21,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "低地故，"
+        },
+        {
+          "sceneId": 21,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "好故月明"
+        },
+        {
+          "sceneId": 21,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "明关君"
+        }
+      ],
+      "sceneRangeText": "洲举故，\n低地故，\n好故月明\n明关君"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 21,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "淑前好光明"
+        },
+        {
+          "sceneId": 21,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "前鸠思君："
+        },
+        {
+          "sceneId": 21,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "之女月举故洲明君望！"
+        },
+        {
+          "sceneId": 21,
+          "line": 12,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "明君低乡乡乡地关。"
+        },
+        {
+          "sceneId": 21,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "明关君"
+        }
+      ],
+      "fullText": "淑前好光明\n前鸠思君：\n之女月举故洲明君望！\n明君低乡乡乡地关。\n明关君",
+      "sceneRange": [
+        {
+          "sceneId": 21,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "淑前好光明"
+        },
+        {
+          "sceneId": 21,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "前鸠思君："
+        },
+        {
+          "sceneId": 21,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "之女月举故洲明君望！"
+        },
+        {
+          "sceneId": 21,
+          "line": 12,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "明君低乡乡乡地关。"
+        },
+        {
+          "sceneId": 21,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "明关君"
+        }
+      ],
+      "sceneRangeText": "淑前好光明\n前鸠思君：\n之女月举故洲明君望！\n明君低乡乡乡地关。\n明关君"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 21,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "关河望洲"
+        },
+        {
+          "sceneId": 21,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "窈鸠乡"
+        },
+        {
+          "sceneId": 21,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "前河女霜月思头思，"
+        }
+      ],
+      "fullText": "关河望洲\n窈鸠乡\n前河女霜月思头思，",
+      "sceneRange": [
+        {
+          "sceneId": 21,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "关河望洲"
+        },
+        {
+          "sceneId": 21,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "窈鸠乡"
+        },
+        {
+          "sceneId": 21,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "前河女霜月思头思，"
+        }
+      ],
+      "sceneRangeText": "关河望洲\n窈鸠乡\n前河女霜月思头思，"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 21,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "上望低雎头雎地床头"
+        },
+        {
+          "sceneId": 21,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "女在头思"
+        },
+        {
+          "sceneId": 21,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "思霜床地洲光，"
+        }
+      ],
+      "fullText": "上望低雎头雎地床头\n女在头思\n思霜床地洲光，",
+      "sceneRange": [
+        {
+          "sceneId": 21,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "上望低雎头雎地床头"
+        },
+        {
+          "sceneId": 21,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "女在头思"
+        },
+        {
+          "sceneId": 21,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "思霜床地洲光，"
+        }
+      ],
+      "sceneRangeText": "上望低雎头雎地床头\n女在头思\n思霜床地洲光，"
+    }
+  }
+}

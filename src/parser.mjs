@@ -1,11 +1,20 @@
 // Incremental parser for the raw markup stream.
 //
 // Markup grammar (ASCII markers, never legal inside verse text):
-//   <<S:<id>>>        open stanza with proofread id (the id is a positive
-//                     integer; ids may be non-sequential after a split)
-//   <<E>>             close the current stanza
-//   <<SPLIT:<newId>>> split the current stanza: the next content byte starts a
-//                     new stanza while the stream is still continuous
+//   <<S:<id>>>            open stanza/scene with proofread id (the id is a
+//                         positive integer; ids may be non-sequential after a
+//                         split)
+//   <<E>>                 close the current stanza/scene
+//   <<SPLIT:<newId>>>     split the current stanza: the next content byte
+//                         starts a new stanza while the stream is continuous
+//
+// Role-rehearsal markers (director annotations, see src/roles.mjs):
+//   <<CAST:<roleId>:<actor>>>  bind a role number to an actor in this scene
+//   <<R:<roleId>[:<actor>]>>>  the following line is spoken solo by that role
+//   <<C:<roleA>:<roleB>>>      open a chorus block for two role numbers
+//   <<CE>>                     close the chorus block (the last line is the
+//                              shared tail)
+//   <<D>>                      the following line is a stage direction
 //
 // The parser works on raw UTF-8 bytes. A chunk may end inside a multi-byte
 // character or inside a marker; unconsumed bytes are retained and rescanned
@@ -109,20 +118,52 @@ export class StreamingParser {
     const eq = body.indexOf(':');
     const kind = eq === -1 ? body : body.slice(0, eq);
     const arg = eq === -1 ? null : body.slice(eq + 1);
-    if (kind !== 'S' && kind !== 'E' && kind !== 'SPLIT') {
-      throw new MarkupError(`unknown markup marker <<${body}>>`);
+
+    if (kind === 'S' || kind === 'SPLIT') {
+      if (!/^[1-9][0-9]*$/.test(arg ?? '')) {
+        throw new MarkupError(`markup marker <<${body}>> needs a positive integer id`);
+      }
+      return { kind, id: Number(arg) };
     }
-    if ((kind === 'S' || kind === 'SPLIT') && !/^[1-9][0-9]*$/.test(arg ?? '')) {
-      throw new MarkupError(`markup marker <<${body}>> needs a positive integer id`);
+    if (kind === 'E') {
+      if (arg !== null) throw new MarkupError('the <<E>> marker takes no argument');
+      return { kind, id: null };
     }
-    if (kind === 'E' && arg !== null) {
-      throw new MarkupError('the <<E>> marker takes no argument');
+    if (kind === 'D' || kind === 'CE') {
+      if (arg !== null) throw new MarkupError(`the <<${kind}>> marker takes no argument`);
+      return { kind, id: null };
     }
-    return { kind, id: arg === null ? null : Number(arg) };
+    if (kind === 'CAST' || kind === 'R') {
+      // The actor may itself contain ':' but never a '>>'; split on the first.
+      const roleArg = arg ?? '';
+      const sep = roleArg.indexOf(':');
+      const rolePart = sep === -1 ? roleArg : roleArg.slice(0, sep);
+      const actor = sep === -1 ? null : roleArg.slice(sep + 1);
+      if (!isPositiveInt(rolePart)) {
+        throw new MarkupError(`markup marker <<${body}>> needs a positive integer role id`);
+      }
+      if (kind === 'CAST' && (actor === null || actor.length === 0)) {
+        throw new MarkupError(`markup marker <<${body}>> needs an actor name`);
+      }
+      return { kind, role: Number(rolePart), actor };
+    }
+    if (kind === 'C') {
+      const parts = arg === null ? [] : arg.split(':');
+      if (parts.length !== 2 || !isPositiveInt(parts[0]) || !isPositiveInt(parts[1])) {
+        throw new MarkupError(`markup marker <<${body}>> needs two positive integer role ids`);
+      }
+      if (parts[0] === parts[1]) {
+        throw new MarkupError(`markup marker <<${body}>> cannot double-cast the same role`);
+      }
+      return { kind, roleA: Number(parts[0]), roleB: Number(parts[1]) };
+    }
+    throw new MarkupError(`unknown markup marker <<${body}>>`);
   }
 
-  #dispatch({ kind, id }, markerStart, markerEnd) {
+  #dispatch(body, markerStart, markerEnd) {
+    const { kind } = body;
     if (kind === 'S') {
+      const { id } = body;
       if (this.open) throw new MarkupError(`cannot open stanza ${id}: another stanza is still open`);
       this.open = true;
       this.openId = id;
@@ -133,10 +174,19 @@ export class StreamingParser {
       this.open = false;
       this.openId = null;
       this.handlers.onClose?.(closedId, markerStart, markerEnd);
-    } else {
+    } else if (kind === 'SPLIT') {
       if (!this.open) throw new MarkupError('SPLIT outside of a stanza');
-      this.openId = id;
-      this.handlers.onSplit?.(id, markerStart, markerEnd);
+      this.openId = body.id;
+      this.handlers.onSplit?.(body.id, markerStart, markerEnd);
+    } else {
+      // The role handlers need the marker's raw start so they can attribute
+      // pending annotations to whichever scene owned the bytes before it.
+      if (!this.open) throw new MarkupError(`<<${kind}>> outside of a stanza`);
+      this.handlers.onRoleMark?.(body, markerStart, markerEnd);
     }
   }
+}
+
+function isPositiveInt(text) {
+  return /^[1-9][0-9]*$/.test(text);
 }

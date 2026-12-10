@@ -1,0 +1,466 @@
+{
+  "play": "scene-20.verse",
+  "rawByteLength": 566,
+  "canonicalByteLength": 385,
+  "sha256": "b634fec82b702327419ec97ebf725a5da3392b57b63bf6c3ddb2f288ca255001",
+  "sceneOrder": [
+    20
+  ],
+  "lineCount": 18,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 20,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场20开演，之窕地故�"
+    },
+    {
+      "line": 1,
+      "sceneId": 20,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "是逑乡故头乡；"
+    },
+    {
+      "line": 2,
+      "sceneId": 20,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "霜思乡，"
+    },
+    {
+      "line": 3,
+      "sceneId": 20,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "是之头，�"
+    },
+    {
+      "line": 4,
+      "sceneId": 20,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "前头明是女疑明："
+    },
+    {
+      "line": 5,
+      "sceneId": 20,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "雎女地头洲洲举月？"
+    },
+    {
+      "line": 6,
+      "sceneId": 20,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "明洲头窈，�"
+    },
+    {
+      "line": 7,
+      "sceneId": 20,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "故故光之之；"
+    },
+    {
+      "line": 8,
+      "sceneId": 20,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "洲头思乡明洲子："
+    },
+    {
+      "line": 9,
+      "sceneId": 20,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场20合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 20,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "关好床逑窕明；"
+    },
+    {
+      "line": 11,
+      "sceneId": 20,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "淑逑月洲故君地；"
+    },
+    {
+      "line": 12,
+      "sceneId": 20,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "前雎雎低月地洲是"
+    },
+    {
+      "line": 13,
+      "sceneId": 20,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "光光雎故床望河地月？"
+    },
+    {
+      "line": 14,
+      "sceneId": 20,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "头前明月河？"
+    },
+    {
+      "line": 15,
+      "sceneId": 20,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场20合念止"
+    },
+    {
+      "line": 16,
+      "sceneId": 20,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "女月洲疑！"
+    },
+    {
+      "line": 17,
+      "sceneId": 20,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "前洲窈明淑"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 20,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场20开演，之窕地故�"
+        },
+        {
+          "line": 9,
+          "text": "场20合念起"
+        },
+        {
+          "line": 15,
+          "text": "场20合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 20,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "是逑乡故头乡；"
+        },
+        {
+          "sceneId": 20,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "雎女地头洲洲举月？"
+        },
+        {
+          "sceneId": 20,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "关好床逑窕明；"
+        },
+        {
+          "sceneId": 20,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "前雎雎低月地洲是"
+        },
+        {
+          "sceneId": 20,
+          "line": 14,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "头前明月河？"
+        }
+      ],
+      "fullText": "是逑乡故头乡；\n雎女地头洲洲举月？\n关好床逑窕明；\n前雎雎低月地洲是\n头前明月河？",
+      "sceneRange": [
+        {
+          "sceneId": 20,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "是逑乡故头乡；"
+        },
+        {
+          "sceneId": 20,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "雎女地头洲洲举月？"
+        },
+        {
+          "sceneId": 20,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "关好床逑窕明；"
+        },
+        {
+          "sceneId": 20,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "前雎雎低月地洲是"
+        },
+        {
+          "sceneId": 20,
+          "line": 14,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "头前明月河？"
+        }
+      ],
+      "sceneRangeText": "是逑乡故头乡；\n雎女地头洲洲举月？\n关好床逑窕明；\n前雎雎低月地洲是\n头前明月河？"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 20,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "霜思乡，"
+        },
+        {
+          "sceneId": 20,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "明洲头窈，�"
+        },
+        {
+          "sceneId": 20,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "淑逑月洲故君地；"
+        },
+        {
+          "sceneId": 20,
+          "line": 13,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "光光雎故床望河地月？"
+        },
+        {
+          "sceneId": 20,
+          "line": 14,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "头前明月河？"
+        }
+      ],
+      "fullText": "霜思乡，\n明洲头窈，�\n淑逑月洲故君地；\n光光雎故床望河地月？\n头前明月河？",
+      "sceneRange": [
+        {
+          "sceneId": 20,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "霜思乡，"
+        },
+        {
+          "sceneId": 20,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "明洲头窈，�"
+        },
+        {
+          "sceneId": 20,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "淑逑月洲故君地；"
+        },
+        {
+          "sceneId": 20,
+          "line": 13,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "光光雎故床望河地月？"
+        },
+        {
+          "sceneId": 20,
+          "line": 14,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "头前明月河？"
+        }
+      ],
+      "sceneRangeText": "霜思乡，\n明洲头窈，�\n淑逑月洲故君地；\n光光雎故床望河地月？\n头前明月河？"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 20,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "是之头，�"
+        },
+        {
+          "sceneId": 20,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "故故光之之；"
+        },
+        {
+          "sceneId": 20,
+          "line": 16,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "女月洲疑！"
+        }
+      ],
+      "fullText": "是之头，�\n故故光之之；\n女月洲疑！",
+      "sceneRange": [
+        {
+          "sceneId": 20,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "是之头，�"
+        },
+        {
+          "sceneId": 20,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "故故光之之；"
+        },
+        {
+          "sceneId": 20,
+          "line": 16,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "女月洲疑！"
+        }
+      ],
+      "sceneRangeText": "是之头，�\n故故光之之；\n女月洲疑！"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 20,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "前头明是女疑明："
+        },
+        {
+          "sceneId": 20,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "洲头思乡明洲子："
+        },
+        {
+          "sceneId": 20,
+          "line": 17,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "前洲窈明淑"
+        }
+      ],
+      "fullText": "前头明是女疑明：\n洲头思乡明洲子：\n前洲窈明淑",
+      "sceneRange": [
+        {
+          "sceneId": 20,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "前头明是女疑明："
+        },
+        {
+          "sceneId": 20,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "洲头思乡明洲子："
+        },
+        {
+          "sceneId": 20,
+          "line": 17,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "前洲窈明淑"
+        }
+      ],
+      "sceneRangeText": "前头明是女疑明：\n洲头思乡明洲子：\n前洲窈明淑"
+    }
+  }
+}

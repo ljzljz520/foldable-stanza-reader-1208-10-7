@@ -1,0 +1,442 @@
+{
+  "play": "scene-11.verse",
+  "rawByteLength": 562,
+  "canonicalByteLength": 381,
+  "sha256": "a71f955963cac602df56b3564f2cf0fe91e47dabcd864835ade20554779a3a68",
+  "sceneOrder": [
+    11
+  ],
+  "lineCount": 17,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 11,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场11开演，鸠明前洲头光"
+    },
+    {
+      "line": 1,
+      "sceneId": 11,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "鸠明逑是雎子床"
+    },
+    {
+      "line": 2,
+      "sceneId": 11,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "前好思床头。"
+    },
+    {
+      "line": 3,
+      "sceneId": 11,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "河君女窈明低明子"
+    },
+    {
+      "line": 4,
+      "sceneId": 11,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "之河乡关之光头望鸠；"
+    },
+    {
+      "line": 5,
+      "sceneId": 11,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "低低头鸠关在明："
+    },
+    {
+      "line": 6,
+      "sceneId": 11,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "床月头光低月是淑低"
+    },
+    {
+      "line": 7,
+      "sceneId": 11,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "明子明月窕疑女女；"
+    },
+    {
+      "line": 8,
+      "sceneId": 11,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "窈淑疑；"
+    },
+    {
+      "line": 9,
+      "sceneId": 11,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场11合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 11,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "月鸠头故前窕之河"
+    },
+    {
+      "line": 11,
+      "sceneId": 11,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "君在明淑关好头疑乡"
+    },
+    {
+      "line": 12,
+      "sceneId": 11,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "鸠明之月女；"
+    },
+    {
+      "line": 13,
+      "sceneId": 11,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "窈疑疑，"
+    },
+    {
+      "line": 14,
+      "sceneId": 11,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场11合念止"
+    },
+    {
+      "line": 15,
+      "sceneId": 11,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "床是女"
+    },
+    {
+      "line": 16,
+      "sceneId": 11,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "头举河望在上头之？"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 11,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场11开演，鸠明前洲头光"
+        },
+        {
+          "line": 9,
+          "text": "场11合念起"
+        },
+        {
+          "line": 14,
+          "text": "场11合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 11,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "鸠明逑是雎子床"
+        },
+        {
+          "sceneId": 11,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "低低头鸠关在明："
+        },
+        {
+          "sceneId": 11,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "月鸠头故前窕之河"
+        },
+        {
+          "sceneId": 11,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "鸠明之月女；"
+        },
+        {
+          "sceneId": 11,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "窈疑疑，"
+        }
+      ],
+      "fullText": "鸠明逑是雎子床\n低低头鸠关在明：\n月鸠头故前窕之河\n鸠明之月女；\n窈疑疑，",
+      "sceneRange": [
+        {
+          "sceneId": 11,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "鸠明逑是雎子床"
+        },
+        {
+          "sceneId": 11,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "低低头鸠关在明："
+        },
+        {
+          "sceneId": 11,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "月鸠头故前窕之河"
+        },
+        {
+          "sceneId": 11,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "鸠明之月女；"
+        },
+        {
+          "sceneId": 11,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "窈疑疑，"
+        }
+      ],
+      "sceneRangeText": "鸠明逑是雎子床\n低低头鸠关在明：\n月鸠头故前窕之河\n鸠明之月女；\n窈疑疑，"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 11,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "前好思床头。"
+        },
+        {
+          "sceneId": 11,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "床月头光低月是淑低"
+        },
+        {
+          "sceneId": 11,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "君在明淑关好头疑乡"
+        },
+        {
+          "sceneId": 11,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "窈疑疑，"
+        }
+      ],
+      "fullText": "前好思床头。\n床月头光低月是淑低\n君在明淑关好头疑乡\n窈疑疑，",
+      "sceneRange": [
+        {
+          "sceneId": 11,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "前好思床头。"
+        },
+        {
+          "sceneId": 11,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "床月头光低月是淑低"
+        },
+        {
+          "sceneId": 11,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "君在明淑关好头疑乡"
+        },
+        {
+          "sceneId": 11,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "窈疑疑，"
+        }
+      ],
+      "sceneRangeText": "前好思床头。\n床月头光低月是淑低\n君在明淑关好头疑乡\n窈疑疑，"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 11,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "河君女窈明低明子"
+        },
+        {
+          "sceneId": 11,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "明子明月窕疑女女；"
+        },
+        {
+          "sceneId": 11,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "床是女"
+        }
+      ],
+      "fullText": "河君女窈明低明子\n明子明月窕疑女女；\n床是女",
+      "sceneRange": [
+        {
+          "sceneId": 11,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "河君女窈明低明子"
+        },
+        {
+          "sceneId": 11,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "明子明月窕疑女女；"
+        },
+        {
+          "sceneId": 11,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "床是女"
+        }
+      ],
+      "sceneRangeText": "河君女窈明低明子\n明子明月窕疑女女；\n床是女"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 11,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "之河乡关之光头望鸠；"
+        },
+        {
+          "sceneId": 11,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "窈淑疑；"
+        },
+        {
+          "sceneId": 11,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "头举河望在上头之？"
+        }
+      ],
+      "fullText": "之河乡关之光头望鸠；\n窈淑疑；\n头举河望在上头之？",
+      "sceneRange": [
+        {
+          "sceneId": 11,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "之河乡关之光头望鸠；"
+        },
+        {
+          "sceneId": 11,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "窈淑疑；"
+        },
+        {
+          "sceneId": 11,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "头举河望在上头之？"
+        }
+      ],
+      "sceneRangeText": "之河乡关之光头望鸠；\n窈淑疑；\n头举河望在上头之？"
+    }
+  }
+}

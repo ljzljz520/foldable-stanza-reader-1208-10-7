@@ -1,0 +1,416 @@
+{
+  "play": "scene-09.verse",
+  "rawByteLength": 503,
+  "canonicalByteLength": 323,
+  "sha256": "cd4323b820e12c68d6d254c3f67b97c08f1997060c4ea4eab0f7482989241886",
+  "sceneOrder": [
+    9
+  ],
+  "lineCount": 16,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 9,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场9开演，前头月故是窕举前；"
+    },
+    {
+      "line": 1,
+      "sceneId": 9,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "前窈女洲"
+    },
+    {
+      "line": 2,
+      "sceneId": 9,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "女低低子月子鸠"
+    },
+    {
+      "line": 3,
+      "sceneId": 9,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "鸠逑床"
+    },
+    {
+      "line": 4,
+      "sceneId": 9,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "之低女明河头窈"
+    },
+    {
+      "line": 5,
+      "sceneId": 9,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "明望逑！"
+    },
+    {
+      "line": 6,
+      "sceneId": 9,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "光上窕雎洲女女明。"
+    },
+    {
+      "line": 7,
+      "sceneId": 9,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "地好乡霜低；"
+    },
+    {
+      "line": 8,
+      "sceneId": 9,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "低低头霜："
+    },
+    {
+      "line": 9,
+      "sceneId": 9,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场9合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 9,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "好关思洲上，"
+    },
+    {
+      "line": 11,
+      "sceneId": 9,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "故前月窕举地疑头洲"
+    },
+    {
+      "line": 12,
+      "sceneId": 9,
+      "kind": "tail",
+      "roleA": 2,
+      "roleB": 1,
+      "text": "河逑明思，"
+    },
+    {
+      "line": 13,
+      "sceneId": 9,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场9合念止"
+    },
+    {
+      "line": 14,
+      "sceneId": 9,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "子乡思洲雎"
+    },
+    {
+      "line": 15,
+      "sceneId": 9,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "举月之洲望关床明！"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 9,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场9开演，前头月故是窕举前；"
+        },
+        {
+          "line": 9,
+          "text": "场9合念起"
+        },
+        {
+          "line": 13,
+          "text": "场9合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 9,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "前窈女洲"
+        },
+        {
+          "sceneId": 9,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "明望逑！"
+        },
+        {
+          "sceneId": 9,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "故前月窕举地疑头洲"
+        },
+        {
+          "sceneId": 9,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "河逑明思，"
+        }
+      ],
+      "fullText": "前窈女洲\n明望逑！\n故前月窕举地疑头洲\n河逑明思，",
+      "sceneRange": [
+        {
+          "sceneId": 9,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "前窈女洲"
+        },
+        {
+          "sceneId": 9,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "明望逑！"
+        },
+        {
+          "sceneId": 9,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "故前月窕举地疑头洲"
+        },
+        {
+          "sceneId": 9,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "河逑明思，"
+        }
+      ],
+      "sceneRangeText": "前窈女洲\n明望逑！\n故前月窕举地疑头洲\n河逑明思，"
+    },
+    "柳三": {
+      "full": [],
+      "fullText": "",
+      "sceneRange": [],
+      "sceneRangeText": ""
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 9,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "鸠逑床"
+        },
+        {
+          "sceneId": 9,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "地好乡霜低；"
+        },
+        {
+          "sceneId": 9,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "子乡思洲雎"
+        }
+      ],
+      "fullText": "鸠逑床\n地好乡霜低；\n子乡思洲雎",
+      "sceneRange": [
+        {
+          "sceneId": 9,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "鸠逑床"
+        },
+        {
+          "sceneId": 9,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "地好乡霜低；"
+        },
+        {
+          "sceneId": 9,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "子乡思洲雎"
+        }
+      ],
+      "sceneRangeText": "鸠逑床\n地好乡霜低；\n子乡思洲雎"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 9,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "女低低子月子鸠"
+        },
+        {
+          "sceneId": 9,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "之低女明河头窈"
+        },
+        {
+          "sceneId": 9,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "光上窕雎洲女女明。"
+        },
+        {
+          "sceneId": 9,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "低低头霜："
+        },
+        {
+          "sceneId": 9,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "好关思洲上，"
+        },
+        {
+          "sceneId": 9,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "河逑明思，"
+        },
+        {
+          "sceneId": 9,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "举月之洲望关床明！"
+        }
+      ],
+      "fullText": "女低低子月子鸠\n之低女明河头窈\n光上窕雎洲女女明。\n低低头霜：\n好关思洲上，\n河逑明思，\n举月之洲望关床明！",
+      "sceneRange": [
+        {
+          "sceneId": 9,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "女低低子月子鸠"
+        },
+        {
+          "sceneId": 9,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "之低女明河头窈"
+        },
+        {
+          "sceneId": 9,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "光上窕雎洲女女明。"
+        },
+        {
+          "sceneId": 9,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "低低头霜："
+        },
+        {
+          "sceneId": 9,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "好关思洲上，"
+        },
+        {
+          "sceneId": 9,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "河逑明思，"
+        },
+        {
+          "sceneId": 9,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "举月之洲望关床明！"
+        }
+      ],
+      "sceneRangeText": "女低低子月子鸠\n之低女明河头窈\n光上窕雎洲女女明。\n低低头霜：\n好关思洲上，\n河逑明思，\n举月之洲望关床明！"
+    }
+  }
+}

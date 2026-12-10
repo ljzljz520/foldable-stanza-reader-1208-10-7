@@ -1,0 +1,466 @@
+{
+  "play": "scene-18.verse",
+  "rawByteLength": 548,
+  "canonicalByteLength": 367,
+  "sha256": "c6c325f41f29a25b9094028d51c611562faced6875335cab89023abe2070d6ef",
+  "sceneOrder": [
+    18
+  ],
+  "lineCount": 18,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 18,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场18开演，窕鸠关乡。"
+    },
+    {
+      "line": 1,
+      "sceneId": 18,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "洲霜雎故？"
+    },
+    {
+      "line": 2,
+      "sceneId": 18,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "君头前子光洲淑？"
+    },
+    {
+      "line": 3,
+      "sceneId": 18,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "鸠上上前霜明故月前！"
+    },
+    {
+      "line": 4,
+      "sceneId": 18,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "鸠床上！"
+    },
+    {
+      "line": 5,
+      "sceneId": 18,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "光地淑月"
+    },
+    {
+      "line": 6,
+      "sceneId": 18,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "疑女逑！"
+    },
+    {
+      "line": 7,
+      "sceneId": 18,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "好头雎低关头"
+    },
+    {
+      "line": 8,
+      "sceneId": 18,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "雎望月关明是光明"
+    },
+    {
+      "line": 9,
+      "sceneId": 18,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场18合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 18,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "举举关上！"
+    },
+    {
+      "line": 11,
+      "sceneId": 18,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "之思雎逑子女"
+    },
+    {
+      "line": 12,
+      "sceneId": 18,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "思窕明淑："
+    },
+    {
+      "line": 13,
+      "sceneId": 18,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "头明女月之女头疑"
+    },
+    {
+      "line": 14,
+      "sceneId": 18,
+      "kind": "tail",
+      "roleA": 2,
+      "roleB": 1,
+      "text": "好窈之窈鸠。"
+    },
+    {
+      "line": 15,
+      "sceneId": 18,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场18合念止"
+    },
+    {
+      "line": 16,
+      "sceneId": 18,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "河望好洲思关光窕："
+    },
+    {
+      "line": 17,
+      "sceneId": 18,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "明头之河前望头低"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 18,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场18开演，窕鸠关乡。"
+        },
+        {
+          "line": 9,
+          "text": "场18合念起"
+        },
+        {
+          "line": 15,
+          "text": "场18合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 18,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "洲霜雎故？"
+        },
+        {
+          "sceneId": 18,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "光地淑月"
+        },
+        {
+          "sceneId": 18,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "之思雎逑子女"
+        },
+        {
+          "sceneId": 18,
+          "line": 13,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "头明女月之女头疑"
+        },
+        {
+          "sceneId": 18,
+          "line": 14,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "好窈之窈鸠。"
+        }
+      ],
+      "fullText": "洲霜雎故？\n光地淑月\n之思雎逑子女\n头明女月之女头疑\n好窈之窈鸠。",
+      "sceneRange": [
+        {
+          "sceneId": 18,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "洲霜雎故？"
+        },
+        {
+          "sceneId": 18,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "光地淑月"
+        },
+        {
+          "sceneId": 18,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "之思雎逑子女"
+        },
+        {
+          "sceneId": 18,
+          "line": 13,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "头明女月之女头疑"
+        },
+        {
+          "sceneId": 18,
+          "line": 14,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "好窈之窈鸠。"
+        }
+      ],
+      "sceneRangeText": "洲霜雎故？\n光地淑月\n之思雎逑子女\n头明女月之女头疑\n好窈之窈鸠。"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 18,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "君头前子光洲淑？"
+        },
+        {
+          "sceneId": 18,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "疑女逑！"
+        },
+        {
+          "sceneId": 18,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "举举关上！"
+        },
+        {
+          "sceneId": 18,
+          "line": 12,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "思窕明淑："
+        },
+        {
+          "sceneId": 18,
+          "line": 14,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "好窈之窈鸠。"
+        }
+      ],
+      "fullText": "君头前子光洲淑？\n疑女逑！\n举举关上！\n思窕明淑：\n好窈之窈鸠。",
+      "sceneRange": [
+        {
+          "sceneId": 18,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "君头前子光洲淑？"
+        },
+        {
+          "sceneId": 18,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "疑女逑！"
+        },
+        {
+          "sceneId": 18,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "举举关上！"
+        },
+        {
+          "sceneId": 18,
+          "line": 12,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "思窕明淑："
+        },
+        {
+          "sceneId": 18,
+          "line": 14,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "好窈之窈鸠。"
+        }
+      ],
+      "sceneRangeText": "君头前子光洲淑？\n疑女逑！\n举举关上！\n思窕明淑：\n好窈之窈鸠。"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 18,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "鸠上上前霜明故月前！"
+        },
+        {
+          "sceneId": 18,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好头雎低关头"
+        },
+        {
+          "sceneId": 18,
+          "line": 16,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "河望好洲思关光窕："
+        }
+      ],
+      "fullText": "鸠上上前霜明故月前！\n好头雎低关头\n河望好洲思关光窕：",
+      "sceneRange": [
+        {
+          "sceneId": 18,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "鸠上上前霜明故月前！"
+        },
+        {
+          "sceneId": 18,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好头雎低关头"
+        },
+        {
+          "sceneId": 18,
+          "line": 16,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "河望好洲思关光窕："
+        }
+      ],
+      "sceneRangeText": "鸠上上前霜明故月前！\n好头雎低关头\n河望好洲思关光窕："
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 18,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "鸠床上！"
+        },
+        {
+          "sceneId": 18,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "雎望月关明是光明"
+        },
+        {
+          "sceneId": 18,
+          "line": 17,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "明头之河前望头低"
+        }
+      ],
+      "fullText": "鸠床上！\n雎望月关明是光明\n明头之河前望头低",
+      "sceneRange": [
+        {
+          "sceneId": 18,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "鸠床上！"
+        },
+        {
+          "sceneId": 18,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "雎望月关明是光明"
+        },
+        {
+          "sceneId": 18,
+          "line": 17,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "明头之河前望头低"
+        }
+      ],
+      "sceneRangeText": "鸠床上！\n雎望月关明是光明\n明头之河前望头低"
+    }
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "play": "scene-22.verse",
+  "rawByteLength": 540,
+  "canonicalByteLength": 359,
+  "sha256": "0a2e0fbdcca180fdedc41ce79ea57c378f35c8a76d8a1de6c882549e64949951",
+  "sceneOrder": [
+    22
+  ],
+  "lineCount": 16,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 22,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场22开演，逑君之低关关关举："
+    },
+    {
+      "line": 1,
+      "sceneId": 22,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "窕故床举河："
+    },
+    {
+      "line": 2,
+      "sceneId": 22,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "月思关地淑故上洲！"
+    },
+    {
+      "line": 3,
+      "sceneId": 22,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "低关之之关乡窈窕明"
+    },
+    {
+      "line": 4,
+      "sceneId": 22,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "地光霜鸠明"
+    },
+    {
+      "line": 5,
+      "sceneId": 22,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "月窕光床鸠疑？"
+    },
+    {
+      "line": 6,
+      "sceneId": 22,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "雎明举淑举上逑疑，"
+    },
+    {
+      "line": 7,
+      "sceneId": 22,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "头之地洲望上，"
+    },
+    {
+      "line": 8,
+      "sceneId": 22,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "河女思君之在月"
+    },
+    {
+      "line": 9,
+      "sceneId": 22,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场22合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 22,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "光上明好；"
+    },
+    {
+      "line": 11,
+      "sceneId": 22,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "之月明"
+    },
+    {
+      "line": 12,
+      "sceneId": 22,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "故低望窈；"
+    },
+    {
+      "line": 13,
+      "sceneId": 22,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场22合念止"
+    },
+    {
+      "line": 14,
+      "sceneId": 22,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "子逑疑窕君举故之头"
+    },
+    {
+      "line": 15,
+      "sceneId": 22,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "上窕在窕子上女关？"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 22,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场22开演，逑君之低关关关举："
+        },
+        {
+          "line": 9,
+          "text": "场22合念起"
+        },
+        {
+          "line": 13,
+          "text": "场22合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 22,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "窕故床举河："
+        },
+        {
+          "sceneId": 22,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "月窕光床鸠疑？"
+        },
+        {
+          "sceneId": 22,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "光上明好；"
+        },
+        {
+          "sceneId": 22,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "故低望窈；"
+        }
+      ],
+      "fullText": "窕故床举河：\n月窕光床鸠疑？\n光上明好；\n故低望窈；",
+      "sceneRange": [
+        {
+          "sceneId": 22,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "窕故床举河："
+        },
+        {
+          "sceneId": 22,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "月窕光床鸠疑？"
+        },
+        {
+          "sceneId": 22,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "光上明好；"
+        },
+        {
+          "sceneId": 22,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "故低望窈；"
+        }
+      ],
+      "sceneRangeText": "窕故床举河：\n月窕光床鸠疑？\n光上明好；\n故低望窈；"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 22,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "月思关地淑故上洲！"
+        },
+        {
+          "sceneId": 22,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "雎明举淑举上逑疑，"
+        },
+        {
+          "sceneId": 22,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "之月明"
+        },
+        {
+          "sceneId": 22,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "故低望窈；"
+        }
+      ],
+      "fullText": "月思关地淑故上洲！\n雎明举淑举上逑疑，\n之月明\n故低望窈；",
+      "sceneRange": [
+        {
+          "sceneId": 22,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "月思关地淑故上洲！"
+        },
+        {
+          "sceneId": 22,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "雎明举淑举上逑疑，"
+        },
+        {
+          "sceneId": 22,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "之月明"
+        },
+        {
+          "sceneId": 22,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "故低望窈；"
+        }
+      ],
+      "sceneRangeText": "月思关地淑故上洲！\n雎明举淑举上逑疑，\n之月明\n故低望窈；"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 22,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "低关之之关乡窈窕明"
+        },
+        {
+          "sceneId": 22,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "头之地洲望上，"
+        },
+        {
+          "sceneId": 22,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "子逑疑窕君举故之头"
+        }
+      ],
+      "fullText": "低关之之关乡窈窕明\n头之地洲望上，\n子逑疑窕君举故之头",
+      "sceneRange": [
+        {
+          "sceneId": 22,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "低关之之关乡窈窕明"
+        },
+        {
+          "sceneId": 22,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "头之地洲望上，"
+        },
+        {
+          "sceneId": 22,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "子逑疑窕君举故之头"
+        }
+      ],
+      "sceneRangeText": "低关之之关乡窈窕明\n头之地洲望上，\n子逑疑窕君举故之头"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 22,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "地光霜鸠明"
+        },
+        {
+          "sceneId": 22,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "河女思君之在月"
+        },
+        {
+          "sceneId": 22,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "上窕在窕子上女关？"
+        }
+      ],
+      "fullText": "地光霜鸠明\n河女思君之在月\n上窕在窕子上女关？",
+      "sceneRange": [
+        {
+          "sceneId": 22,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "地光霜鸠明"
+        },
+        {
+          "sceneId": 22,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "河女思君之在月"
+        },
+        {
+          "sceneId": 22,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "上窕在窕子上女关？"
+        }
+      ],
+      "sceneRangeText": "地光霜鸠明\n河女思君之在月\n上窕在窕子上女关？"
+    }
+  }
+}

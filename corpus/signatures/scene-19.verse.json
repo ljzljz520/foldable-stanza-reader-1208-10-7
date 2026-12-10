@@ -1,0 +1,442 @@
+{
+  "play": "scene-19.verse",
+  "rawByteLength": 529,
+  "canonicalByteLength": 348,
+  "sha256": "d5972d2d051ac43a3efcd93ef7d970d2ef7d1f7a44af6bfb3234ed058c96fd74",
+  "sceneOrder": [
+    19
+  ],
+  "lineCount": 17,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 19,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场19开演，地逑明淑乡窕？"
+    },
+    {
+      "line": 1,
+      "sceneId": 19,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "明地头子举！"
+    },
+    {
+      "line": 2,
+      "sceneId": 19,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "好君月关头明头"
+    },
+    {
+      "line": 3,
+      "sceneId": 19,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "思光关女月霜在"
+    },
+    {
+      "line": 4,
+      "sceneId": 19,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "思明好举。"
+    },
+    {
+      "line": 5,
+      "sceneId": 19,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "望明霜："
+    },
+    {
+      "line": 6,
+      "sceneId": 19,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "淑子淑窕地故前，"
+    },
+    {
+      "line": 7,
+      "sceneId": 19,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "雎前君光头明地鸠低！"
+    },
+    {
+      "line": 8,
+      "sceneId": 19,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "头前故乡月！"
+    },
+    {
+      "line": 9,
+      "sceneId": 19,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场19合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 19,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "床头前月月逑："
+    },
+    {
+      "line": 11,
+      "sceneId": 19,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "淑关之"
+    },
+    {
+      "line": 12,
+      "sceneId": 19,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "关乡低故霜子月思；"
+    },
+    {
+      "line": 13,
+      "sceneId": 19,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "明关地头上；"
+    },
+    {
+      "line": 14,
+      "sceneId": 19,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场19合念止"
+    },
+    {
+      "line": 15,
+      "sceneId": 19,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "乡头雎疑前"
+    },
+    {
+      "line": 16,
+      "sceneId": 19,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "之月头上。"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 19,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场19开演，地逑明淑乡窕？"
+        },
+        {
+          "line": 9,
+          "text": "场19合念起"
+        },
+        {
+          "line": 14,
+          "text": "场19合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 19,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "明地头子举！"
+        },
+        {
+          "sceneId": 19,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "望明霜："
+        },
+        {
+          "sceneId": 19,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "床头前月月逑："
+        },
+        {
+          "sceneId": 19,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "关乡低故霜子月思；"
+        },
+        {
+          "sceneId": 19,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "明关地头上；"
+        }
+      ],
+      "fullText": "明地头子举！\n望明霜：\n床头前月月逑：\n关乡低故霜子月思；\n明关地头上；",
+      "sceneRange": [
+        {
+          "sceneId": 19,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "明地头子举！"
+        },
+        {
+          "sceneId": 19,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "望明霜："
+        },
+        {
+          "sceneId": 19,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "床头前月月逑："
+        },
+        {
+          "sceneId": 19,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "关乡低故霜子月思；"
+        },
+        {
+          "sceneId": 19,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "明关地头上；"
+        }
+      ],
+      "sceneRangeText": "明地头子举！\n望明霜：\n床头前月月逑：\n关乡低故霜子月思；\n明关地头上；"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 19,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "好君月关头明头"
+        },
+        {
+          "sceneId": 19,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "淑子淑窕地故前，"
+        },
+        {
+          "sceneId": 19,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "淑关之"
+        },
+        {
+          "sceneId": 19,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "明关地头上；"
+        }
+      ],
+      "fullText": "好君月关头明头\n淑子淑窕地故前，\n淑关之\n明关地头上；",
+      "sceneRange": [
+        {
+          "sceneId": 19,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "好君月关头明头"
+        },
+        {
+          "sceneId": 19,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "淑子淑窕地故前，"
+        },
+        {
+          "sceneId": 19,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "淑关之"
+        },
+        {
+          "sceneId": 19,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "明关地头上；"
+        }
+      ],
+      "sceneRangeText": "好君月关头明头\n淑子淑窕地故前，\n淑关之\n明关地头上；"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 19,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "思光关女月霜在"
+        },
+        {
+          "sceneId": 19,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "雎前君光头明地鸠低！"
+        },
+        {
+          "sceneId": 19,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "乡头雎疑前"
+        }
+      ],
+      "fullText": "思光关女月霜在\n雎前君光头明地鸠低！\n乡头雎疑前",
+      "sceneRange": [
+        {
+          "sceneId": 19,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "思光关女月霜在"
+        },
+        {
+          "sceneId": 19,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "雎前君光头明地鸠低！"
+        },
+        {
+          "sceneId": 19,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "乡头雎疑前"
+        }
+      ],
+      "sceneRangeText": "思光关女月霜在\n雎前君光头明地鸠低！\n乡头雎疑前"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 19,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "思明好举。"
+        },
+        {
+          "sceneId": 19,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "头前故乡月！"
+        },
+        {
+          "sceneId": 19,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "之月头上。"
+        }
+      ],
+      "fullText": "思明好举。\n头前故乡月！\n之月头上。",
+      "sceneRange": [
+        {
+          "sceneId": 19,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "思明好举。"
+        },
+        {
+          "sceneId": 19,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "头前故乡月！"
+        },
+        {
+          "sceneId": 19,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "之月头上。"
+        }
+      ],
+      "sceneRangeText": "思明好举。\n头前故乡月！\n之月头上。"
+    }
+  }
+}

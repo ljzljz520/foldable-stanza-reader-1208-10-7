@@ -1,0 +1,418 @@
+{
+  "play": "scene-03.verse",
+  "rawByteLength": 545,
+  "canonicalByteLength": 365,
+  "sha256": "be28f6eb68fb89817ac515b57949c1085dfde792db0eecf3a80f7c54df1e9757",
+  "sceneOrder": [
+    3
+  ],
+  "lineCount": 16,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 3,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场3开演，窈低子在；"
+    },
+    {
+      "line": 1,
+      "sceneId": 3,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "淑望疑淑女；"
+    },
+    {
+      "line": 2,
+      "sceneId": 3,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "乡好好头好思。"
+    },
+    {
+      "line": 3,
+      "sceneId": 3,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "淑淑前乡河上；"
+    },
+    {
+      "line": 4,
+      "sceneId": 3,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "头举君乡疑洲头关洲"
+    },
+    {
+      "line": 5,
+      "sceneId": 3,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "好月霜故是窈之"
+    },
+    {
+      "line": 6,
+      "sceneId": 3,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "河河光思洲窕上！"
+    },
+    {
+      "line": 7,
+      "sceneId": 3,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "洲疑洲窈逑河！"
+    },
+    {
+      "line": 8,
+      "sceneId": 3,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "明疑上明明上关低床？"
+    },
+    {
+      "line": 9,
+      "sceneId": 3,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场3合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 3,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "乡好关举举望关女淑，"
+    },
+    {
+      "line": 11,
+      "sceneId": 3,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "头窈明洲光雎故明光？"
+    },
+    {
+      "line": 12,
+      "sceneId": 3,
+      "kind": "tail",
+      "roleA": 2,
+      "roleB": 1,
+      "text": "河头子月头好疑"
+    },
+    {
+      "line": 13,
+      "sceneId": 3,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场3合念止"
+    },
+    {
+      "line": 14,
+      "sceneId": 3,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "疑关霜"
+    },
+    {
+      "line": 15,
+      "sceneId": 3,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "光在头月是乡"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 3,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场3开演，窈低子在；"
+        },
+        {
+          "line": 9,
+          "text": "场3合念起"
+        },
+        {
+          "line": 13,
+          "text": "场3合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 3,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "淑望疑淑女；"
+        },
+        {
+          "sceneId": 3,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "好月霜故是窈之"
+        },
+        {
+          "sceneId": 3,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "头窈明洲光雎故明光？"
+        },
+        {
+          "sceneId": 3,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "河头子月头好疑"
+        }
+      ],
+      "fullText": "淑望疑淑女；\n好月霜故是窈之\n头窈明洲光雎故明光？\n河头子月头好疑",
+      "sceneRange": [
+        {
+          "sceneId": 3,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "淑望疑淑女；"
+        },
+        {
+          "sceneId": 3,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "好月霜故是窈之"
+        },
+        {
+          "sceneId": 3,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "头窈明洲光雎故明光？"
+        },
+        {
+          "sceneId": 3,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "河头子月头好疑"
+        }
+      ],
+      "sceneRangeText": "淑望疑淑女；\n好月霜故是窈之\n头窈明洲光雎故明光？\n河头子月头好疑"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 3,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "乡好好头好思。"
+        },
+        {
+          "sceneId": 3,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "河河光思洲窕上！"
+        },
+        {
+          "sceneId": 3,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "乡好关举举望关女淑，"
+        },
+        {
+          "sceneId": 3,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "河头子月头好疑"
+        }
+      ],
+      "fullText": "乡好好头好思。\n河河光思洲窕上！\n乡好关举举望关女淑，\n河头子月头好疑",
+      "sceneRange": [
+        {
+          "sceneId": 3,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "乡好好头好思。"
+        },
+        {
+          "sceneId": 3,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "河河光思洲窕上！"
+        },
+        {
+          "sceneId": 3,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "乡好关举举望关女淑，"
+        },
+        {
+          "sceneId": 3,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "河头子月头好疑"
+        }
+      ],
+      "sceneRangeText": "乡好好头好思。\n河河光思洲窕上！\n乡好关举举望关女淑，\n河头子月头好疑"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 3,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "淑淑前乡河上；"
+        },
+        {
+          "sceneId": 3,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "洲疑洲窈逑河！"
+        },
+        {
+          "sceneId": 3,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "疑关霜"
+        }
+      ],
+      "fullText": "淑淑前乡河上；\n洲疑洲窈逑河！\n疑关霜",
+      "sceneRange": [
+        {
+          "sceneId": 3,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "淑淑前乡河上；"
+        },
+        {
+          "sceneId": 3,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "洲疑洲窈逑河！"
+        },
+        {
+          "sceneId": 3,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "疑关霜"
+        }
+      ],
+      "sceneRangeText": "淑淑前乡河上；\n洲疑洲窈逑河！\n疑关霜"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 3,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "头举君乡疑洲头关洲"
+        },
+        {
+          "sceneId": 3,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "明疑上明明上关低床？"
+        },
+        {
+          "sceneId": 3,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "光在头月是乡"
+        }
+      ],
+      "fullText": "头举君乡疑洲头关洲\n明疑上明明上关低床？\n光在头月是乡",
+      "sceneRange": [
+        {
+          "sceneId": 3,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "头举君乡疑洲头关洲"
+        },
+        {
+          "sceneId": 3,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "明疑上明明上关低床？"
+        },
+        {
+          "sceneId": 3,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "光在头月是乡"
+        }
+      ],
+      "sceneRangeText": "头举君乡疑洲头关洲\n明疑上明明上关低床？\n光在头月是乡"
+    }
+  }
+}

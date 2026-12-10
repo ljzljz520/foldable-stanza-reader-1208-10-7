@@ -1,0 +1,442 @@
+{
+  "play": "scene-15.verse",
+  "rawByteLength": 535,
+  "canonicalByteLength": 354,
+  "sha256": "dcb30abe925a94fc96a23a624100807f0f899e6da40bdaf7e0f1938276c28682",
+  "sceneOrder": [
+    15
+  ],
+  "lineCount": 17,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 15,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场15开演，雎光地河上关。"
+    },
+    {
+      "line": 1,
+      "sceneId": 15,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "上是关之地霜在低"
+    },
+    {
+      "line": 2,
+      "sceneId": 15,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "月君上。"
+    },
+    {
+      "line": 3,
+      "sceneId": 15,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "洲疑月月河头逑"
+    },
+    {
+      "line": 4,
+      "sceneId": 15,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "疑月子逑举是乡"
+    },
+    {
+      "line": 5,
+      "sceneId": 15,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "明月月逑低窕，"
+    },
+    {
+      "line": 6,
+      "sceneId": 15,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "洲床关关疑故？"
+    },
+    {
+      "line": 7,
+      "sceneId": 15,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "明之是"
+    },
+    {
+      "line": 8,
+      "sceneId": 15,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "窈子头乡女窕光"
+    },
+    {
+      "line": 9,
+      "sceneId": 15,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场15合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 15,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "上窈女月雎望明？"
+    },
+    {
+      "line": 11,
+      "sceneId": 15,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "子地前在前关逑思"
+    },
+    {
+      "line": 12,
+      "sceneId": 15,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "月窈光洲鸠月？"
+    },
+    {
+      "line": 13,
+      "sceneId": 15,
+      "kind": "tail",
+      "roleA": 2,
+      "roleB": 1,
+      "text": "望低洲逑明雎"
+    },
+    {
+      "line": 14,
+      "sceneId": 15,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场15合念止"
+    },
+    {
+      "line": 15,
+      "sceneId": 15,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "疑思光在床低头头"
+    },
+    {
+      "line": 16,
+      "sceneId": 15,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "淑之关"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 15,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场15开演，雎光地河上关。"
+        },
+        {
+          "line": 9,
+          "text": "场15合念起"
+        },
+        {
+          "line": 14,
+          "text": "场15合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 15,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "上是关之地霜在低"
+        },
+        {
+          "sceneId": 15,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "明月月逑低窕，"
+        },
+        {
+          "sceneId": 15,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "子地前在前关逑思"
+        },
+        {
+          "sceneId": 15,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "望低洲逑明雎"
+        }
+      ],
+      "fullText": "上是关之地霜在低\n明月月逑低窕，\n子地前在前关逑思\n望低洲逑明雎",
+      "sceneRange": [
+        {
+          "sceneId": 15,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "上是关之地霜在低"
+        },
+        {
+          "sceneId": 15,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "明月月逑低窕，"
+        },
+        {
+          "sceneId": 15,
+          "line": 11,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "子地前在前关逑思"
+        },
+        {
+          "sceneId": 15,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "望低洲逑明雎"
+        }
+      ],
+      "sceneRangeText": "上是关之地霜在低\n明月月逑低窕，\n子地前在前关逑思\n望低洲逑明雎"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 15,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "月君上。"
+        },
+        {
+          "sceneId": 15,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "洲床关关疑故？"
+        },
+        {
+          "sceneId": 15,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "上窈女月雎望明？"
+        },
+        {
+          "sceneId": 15,
+          "line": 12,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "月窈光洲鸠月？"
+        },
+        {
+          "sceneId": 15,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "望低洲逑明雎"
+        }
+      ],
+      "fullText": "月君上。\n洲床关关疑故？\n上窈女月雎望明？\n月窈光洲鸠月？\n望低洲逑明雎",
+      "sceneRange": [
+        {
+          "sceneId": 15,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "月君上。"
+        },
+        {
+          "sceneId": 15,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "洲床关关疑故？"
+        },
+        {
+          "sceneId": 15,
+          "line": 10,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "上窈女月雎望明？"
+        },
+        {
+          "sceneId": 15,
+          "line": 12,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "月窈光洲鸠月？"
+        },
+        {
+          "sceneId": 15,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "望低洲逑明雎"
+        }
+      ],
+      "sceneRangeText": "月君上。\n洲床关关疑故？\n上窈女月雎望明？\n月窈光洲鸠月？\n望低洲逑明雎"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 15,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "洲疑月月河头逑"
+        },
+        {
+          "sceneId": 15,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "明之是"
+        },
+        {
+          "sceneId": 15,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "疑思光在床低头头"
+        }
+      ],
+      "fullText": "洲疑月月河头逑\n明之是\n疑思光在床低头头",
+      "sceneRange": [
+        {
+          "sceneId": 15,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "洲疑月月河头逑"
+        },
+        {
+          "sceneId": 15,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "明之是"
+        },
+        {
+          "sceneId": 15,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "疑思光在床低头头"
+        }
+      ],
+      "sceneRangeText": "洲疑月月河头逑\n明之是\n疑思光在床低头头"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 15,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "疑月子逑举是乡"
+        },
+        {
+          "sceneId": 15,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "窈子头乡女窕光"
+        },
+        {
+          "sceneId": 15,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "淑之关"
+        }
+      ],
+      "fullText": "疑月子逑举是乡\n窈子头乡女窕光\n淑之关",
+      "sceneRange": [
+        {
+          "sceneId": 15,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "疑月子逑举是乡"
+        },
+        {
+          "sceneId": 15,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "窈子头乡女窕光"
+        },
+        {
+          "sceneId": 15,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "淑之关"
+        }
+      ],
+      "sceneRangeText": "疑月子逑举是乡\n窈子头乡女窕光\n淑之关"
+    }
+  }
+}

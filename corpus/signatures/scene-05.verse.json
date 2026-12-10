@@ -1,0 +1,418 @@
+{
+  "play": "scene-05.verse",
+  "rawByteLength": 485,
+  "canonicalByteLength": 305,
+  "sha256": "e0f3b796e3a9111be5b09a1eeaeb02c6b2a890cbddc3b5c81c13f208b00b4cd4",
+  "sceneOrder": [
+    5
+  ],
+  "lineCount": 16,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 5,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场5开演，逑河关月："
+    },
+    {
+      "line": 1,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "床逑雎床明前。"
+    },
+    {
+      "line": 2,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "明望头关好窈关，"
+    },
+    {
+      "line": 3,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "洲思思望雎好："
+    },
+    {
+      "line": 4,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "子河明之淑望"
+    },
+    {
+      "line": 5,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "月是月明好？"
+    },
+    {
+      "line": 6,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "疑河头低地？"
+    },
+    {
+      "line": 7,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "河前鸠窕："
+    },
+    {
+      "line": 8,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "关君鸠望望好"
+    },
+    {
+      "line": 9,
+      "sceneId": 5,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场5合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 5,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "上举思"
+    },
+    {
+      "line": 11,
+      "sceneId": 5,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "河月低头光疑？"
+    },
+    {
+      "line": 12,
+      "sceneId": 5,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "霜疑洲明举是"
+    },
+    {
+      "line": 13,
+      "sceneId": 5,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场5合念止"
+    },
+    {
+      "line": 14,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "窕前窕前之"
+    },
+    {
+      "line": 15,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "故鸠是河！"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 5,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场5开演，逑河关月："
+        },
+        {
+          "line": 9,
+          "text": "场5合念起"
+        },
+        {
+          "line": 13,
+          "text": "场5合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 5,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "床逑雎床明前。"
+        },
+        {
+          "sceneId": 5,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "月是月明好？"
+        },
+        {
+          "sceneId": 5,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "上举思"
+        },
+        {
+          "sceneId": 5,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "霜疑洲明举是"
+        }
+      ],
+      "fullText": "床逑雎床明前。\n月是月明好？\n上举思\n霜疑洲明举是",
+      "sceneRange": [
+        {
+          "sceneId": 5,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "床逑雎床明前。"
+        },
+        {
+          "sceneId": 5,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "月是月明好？"
+        },
+        {
+          "sceneId": 5,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "上举思"
+        },
+        {
+          "sceneId": 5,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "霜疑洲明举是"
+        }
+      ],
+      "sceneRangeText": "床逑雎床明前。\n月是月明好？\n上举思\n霜疑洲明举是"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 5,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "明望头关好窈关，"
+        },
+        {
+          "sceneId": 5,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "疑河头低地？"
+        },
+        {
+          "sceneId": 5,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "河月低头光疑？"
+        },
+        {
+          "sceneId": 5,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "霜疑洲明举是"
+        }
+      ],
+      "fullText": "明望头关好窈关，\n疑河头低地？\n河月低头光疑？\n霜疑洲明举是",
+      "sceneRange": [
+        {
+          "sceneId": 5,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "明望头关好窈关，"
+        },
+        {
+          "sceneId": 5,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "疑河头低地？"
+        },
+        {
+          "sceneId": 5,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "河月低头光疑？"
+        },
+        {
+          "sceneId": 5,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "霜疑洲明举是"
+        }
+      ],
+      "sceneRangeText": "明望头关好窈关，\n疑河头低地？\n河月低头光疑？\n霜疑洲明举是"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 5,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "洲思思望雎好："
+        },
+        {
+          "sceneId": 5,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "河前鸠窕："
+        },
+        {
+          "sceneId": 5,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "窕前窕前之"
+        }
+      ],
+      "fullText": "洲思思望雎好：\n河前鸠窕：\n窕前窕前之",
+      "sceneRange": [
+        {
+          "sceneId": 5,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "洲思思望雎好："
+        },
+        {
+          "sceneId": 5,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "河前鸠窕："
+        },
+        {
+          "sceneId": 5,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "窕前窕前之"
+        }
+      ],
+      "sceneRangeText": "洲思思望雎好：\n河前鸠窕：\n窕前窕前之"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 5,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "子河明之淑望"
+        },
+        {
+          "sceneId": 5,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "关君鸠望望好"
+        },
+        {
+          "sceneId": 5,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "故鸠是河！"
+        }
+      ],
+      "fullText": "子河明之淑望\n关君鸠望望好\n故鸠是河！",
+      "sceneRange": [
+        {
+          "sceneId": 5,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "子河明之淑望"
+        },
+        {
+          "sceneId": 5,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "关君鸠望望好"
+        },
+        {
+          "sceneId": 5,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "故鸠是河！"
+        }
+      ],
+      "sceneRangeText": "子河明之淑望\n关君鸠望望好\n故鸠是河！"
+    }
+  }
+}

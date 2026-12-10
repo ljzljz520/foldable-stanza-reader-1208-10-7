@@ -1,0 +1,466 @@
+{
+  "play": "scene-04.verse",
+  "rawByteLength": 532,
+  "canonicalByteLength": 352,
+  "sha256": "7dd09c49ddedfb5c658733bd7d6f338471068a76a28ec4760cc21c0293f4bf56",
+  "sceneOrder": [
+    4
+  ],
+  "lineCount": 18,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 4,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场4开演，故洲窕逑，"
+    },
+    {
+      "line": 1,
+      "sceneId": 4,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "床月好好鸠关望洲。"
+    },
+    {
+      "line": 2,
+      "sceneId": 4,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "望淑鸠洲�"
+    },
+    {
+      "line": 3,
+      "sceneId": 4,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "关好关女窈头明河："
+    },
+    {
+      "line": 4,
+      "sceneId": 4,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "乡低好雎逑头望；"
+    },
+    {
+      "line": 5,
+      "sceneId": 4,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "地举之举淑？"
+    },
+    {
+      "line": 6,
+      "sceneId": 4,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "河河地关君君君光"
+    },
+    {
+      "line": 7,
+      "sceneId": 4,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "头霜窈"
+    },
+    {
+      "line": 8,
+      "sceneId": 4,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "在淑淑子！"
+    },
+    {
+      "line": 9,
+      "sceneId": 4,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场4合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 4,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "关君明"
+    },
+    {
+      "line": 11,
+      "sceneId": 4,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "床鸠月故举前淑�"
+    },
+    {
+      "line": 12,
+      "sceneId": 4,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "月鸠雎望举君望�"
+    },
+    {
+      "line": 13,
+      "sceneId": 4,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "月疑地床关，"
+    },
+    {
+      "line": 14,
+      "sceneId": 4,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "低河明明"
+    },
+    {
+      "line": 15,
+      "sceneId": 4,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场4合念止"
+    },
+    {
+      "line": 16,
+      "sceneId": 4,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "子好前淑地关"
+    },
+    {
+      "line": 17,
+      "sceneId": 4,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "乡君霜，"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 4,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场4开演，故洲窕逑，"
+        },
+        {
+          "line": 9,
+          "text": "场4合念起"
+        },
+        {
+          "line": 15,
+          "text": "场4合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 4,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "床月好好鸠关望洲。"
+        },
+        {
+          "sceneId": 4,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "地举之举淑？"
+        },
+        {
+          "sceneId": 4,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "关君明"
+        },
+        {
+          "sceneId": 4,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "月鸠雎望举君望�"
+        },
+        {
+          "sceneId": 4,
+          "line": 14,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "低河明明"
+        }
+      ],
+      "fullText": "床月好好鸠关望洲。\n地举之举淑？\n关君明\n月鸠雎望举君望�\n低河明明",
+      "sceneRange": [
+        {
+          "sceneId": 4,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "床月好好鸠关望洲。"
+        },
+        {
+          "sceneId": 4,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "地举之举淑？"
+        },
+        {
+          "sceneId": 4,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "关君明"
+        },
+        {
+          "sceneId": 4,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "月鸠雎望举君望�"
+        },
+        {
+          "sceneId": 4,
+          "line": 14,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "低河明明"
+        }
+      ],
+      "sceneRangeText": "床月好好鸠关望洲。\n地举之举淑？\n关君明\n月鸠雎望举君望�\n低河明明"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 4,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "望淑鸠洲�"
+        },
+        {
+          "sceneId": 4,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "河河地关君君君光"
+        },
+        {
+          "sceneId": 4,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "床鸠月故举前淑�"
+        },
+        {
+          "sceneId": 4,
+          "line": 13,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "月疑地床关，"
+        },
+        {
+          "sceneId": 4,
+          "line": 14,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "低河明明"
+        }
+      ],
+      "fullText": "望淑鸠洲�\n河河地关君君君光\n床鸠月故举前淑�\n月疑地床关，\n低河明明",
+      "sceneRange": [
+        {
+          "sceneId": 4,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "望淑鸠洲�"
+        },
+        {
+          "sceneId": 4,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "河河地关君君君光"
+        },
+        {
+          "sceneId": 4,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "床鸠月故举前淑�"
+        },
+        {
+          "sceneId": 4,
+          "line": 13,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "月疑地床关，"
+        },
+        {
+          "sceneId": 4,
+          "line": 14,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "低河明明"
+        }
+      ],
+      "sceneRangeText": "望淑鸠洲�\n河河地关君君君光\n床鸠月故举前淑�\n月疑地床关，\n低河明明"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 4,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "关好关女窈头明河："
+        },
+        {
+          "sceneId": 4,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "头霜窈"
+        },
+        {
+          "sceneId": 4,
+          "line": 16,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "子好前淑地关"
+        }
+      ],
+      "fullText": "关好关女窈头明河：\n头霜窈\n子好前淑地关",
+      "sceneRange": [
+        {
+          "sceneId": 4,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "关好关女窈头明河："
+        },
+        {
+          "sceneId": 4,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "头霜窈"
+        },
+        {
+          "sceneId": 4,
+          "line": 16,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "子好前淑地关"
+        }
+      ],
+      "sceneRangeText": "关好关女窈头明河：\n头霜窈\n子好前淑地关"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 4,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "乡低好雎逑头望；"
+        },
+        {
+          "sceneId": 4,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "在淑淑子！"
+        },
+        {
+          "sceneId": 4,
+          "line": 17,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "乡君霜，"
+        }
+      ],
+      "fullText": "乡低好雎逑头望；\n在淑淑子！\n乡君霜，",
+      "sceneRange": [
+        {
+          "sceneId": 4,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "乡低好雎逑头望；"
+        },
+        {
+          "sceneId": 4,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "在淑淑子！"
+        },
+        {
+          "sceneId": 4,
+          "line": 17,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "乡君霜，"
+        }
+      ],
+      "sceneRangeText": "乡低好雎逑头望；\n在淑淑子！\n乡君霜，"
+    }
+  }
+}

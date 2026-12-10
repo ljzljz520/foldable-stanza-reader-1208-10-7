@@ -1,5 +1,6 @@
 import { Volume } from '../src/volume.mjs';
 import { ReaderView } from '../src/view.mjs';
+import { RoleVolume } from '../src/roles.mjs';
 import { encodeString } from '../src/utf8.mjs';
 
 // Inline sample so the demo needs no fetch step; it contains an in-stream split.
@@ -14,7 +15,39 @@ const SAMPLE = [
   '<<E>>',
 ].join('');
 
+// A short role-marked rehearsal for the casting panel: solo, chorus and a
+// stage direction in scene 1, then a mid-rehearsal reassignment in scene 2.
+const REHEARSAL = [
+  '<<S:1>>\n',
+  '<<CAST:1:沈砚>><<CAST:2:柳三>><<CAST:3:白露>><<CAST:4:程七>>\n',
+  '<<D>>开场：灯亮，四人立于台前\n',
+  '<<R:1>>沈砚引一句\n',
+  '<<R:2>>柳三接一句\n',
+  '<<R:3>>白露转一句\n',
+  '<<R:4>>程七收一句\n',
+  '<<R:1>>沈砚再引\n',
+  '<<R:2>>柳三再接\n',
+  '<<R:3>>白露再转\n',
+  '<<R:4>>程七再收\n',
+  '<<D>>合念起\n',
+  '<<C:1:2>>\n',
+  '沈砚合念上句\n',
+  '柳三合念下句\n',
+  '二人同收此尾\n',
+  '<<CE>>\n',
+  '<<D>>合念止，灯暗\n',
+  '<<E>>\n',
+  '<<S:2>>\n',
+  '<<CAST:1:沈砚>><<CAST:2:程七>><<CAST:3:白露>><<CAST:4:程七>>\n',
+  '<<D>>换人：程七代柳三领合念\n',
+  '<<R:1>>沈砚开场\n',
+  '<<R:2>>程七续领此角\n',
+  '<<R:1>>沈砚收场\n',
+  '<<E>>\n',
+].join('');
+
 const volume = Volume.fromMarkup(encodeString(SAMPLE));
+const rehearsal = RoleVolume.fromStream(encodeString(REHEARSAL));
 const views = {
   preview: new ReaderView(volume, 'preview'),
   overview: new ReaderView(volume, 'overview'),
@@ -85,3 +118,114 @@ for (const [name, section] of Object.entries({ preview: '#preview', overview: '#
   });
   render(name);
 }
+
+// --- Role casting panel ------------------------------------------------------
+function renderDirections() {
+  const host = document.querySelector('#rehearsal .directions');
+  host.textContent = '';
+  for (const block of rehearsal.directions()) {
+    const group = document.createElement('div');
+    group.className = 'dir-block';
+    const title = document.createElement('div');
+    title.className = 'meta';
+    title.textContent = `第 ${block.sceneId} 幕 · 舞台提示`;
+    group.appendChild(title);
+    for (const line of block.lines) {
+      const item = document.createElement('div');
+      item.className = 'dir-line';
+      item.textContent = line.text;
+      group.appendChild(item);
+    }
+    host.appendChild(group);
+  }
+}
+
+function renderCast() {
+  const roster = document.querySelector('#rehearsal .roster');
+  roster.textContent = '';
+  for (let s = 0; s < rehearsal.sceneCount; s += 1) {
+    const cast = rehearsal.sceneCast(s);
+    const item = document.createElement('div');
+    item.className = 'meta';
+    const names = [...cast.entries()].map(([role, actor]) => `角色${role}=${actor}`).join('，');
+    item.textContent = `第 ${rehearsal.sceneIdAt(s)} 幕：${names}`;
+    roster.appendChild(item);
+  }
+}
+
+function renderBook(actor) {
+  const preview = document.querySelector('#rehearsal .book');
+  const items = actor === '__none__' ? [] : rehearsal.claimFull(actor).items;
+  preview.textContent = '';
+  if (items.length === 0) {
+    const empty = document.createElement('div');
+    empty.className = 'meta';
+    empty.textContent =
+      actor === '__none__' ? '选择一位演员领取完整词本' : '这位演员在本场没有可领的词';
+    preview.appendChild(empty);
+    return;
+  }
+  const last = items[items.length - 1];
+  const header = document.createElement('div');
+  header.className = 'meta';
+  header.textContent = `${actor} 领取 ${items.length} 句，最后一幕为第 ${last.sceneId} 幕`;
+  preview.appendChild(header);
+  for (const item of items) {
+    const row = document.createElement('div');
+    row.className = `book-line kind-${item.kind}`;
+    row.innerHTML = `<span class="meta">幕 ${item.sceneId} · ${item.kind}${item.shared ? ' · 合念尾' : ''}</span> `;
+    row.appendChild(document.createTextNode(item.text));
+    preview.appendChild(row);
+  }
+}
+
+function fillActors() {
+  const select = document.querySelector('#rehearsal .actor-pick');
+  select.textContent = '';
+  const placeholder = document.createElement('option');
+  placeholder.value = '__none__';
+  placeholder.textContent = '选择演员';
+  select.appendChild(placeholder);
+  const actors = new Set();
+  for (let s = 0; s < rehearsal.sceneCount; s += 1) {
+    for (const actor of rehearsal.sceneCast(s).values()) actors.add(actor);
+  }
+  for (const actor of actors) {
+    const option = document.createElement('option');
+    option.value = actor;
+    option.textContent = actor;
+    select.appendChild(option);
+  }
+  select.addEventListener('change', () => renderBook(select.value));
+}
+
+renderDirections();
+renderCast();
+fillActors();
+renderBook('__none__');
+
+// A range claim demo: click two book lines to select a paragraph, then claim.
+let rangeStart = null;
+document.querySelector('#rehearsal .book').addEventListener('click', (event) => {
+  const line = event.target.closest('.book-line');
+  if (!line) return;
+  const index = [...document.querySelectorAll('#rehearsal .book .book-line')].indexOf(line);
+  if (rangeStart === null) {
+    rangeStart = index;
+    notify(`已圈选起点第 ${index + 1} 句，再点一句完成圈选`);
+  } else {
+    const from = Math.min(rangeStart, index);
+    const to = Math.max(rangeStart, index);
+    const select = document.querySelector('#rehearsal .actor-pick');
+    const actor = select.value;
+    if (actor === '__none__') {
+      notify('请先在上方选择领取的演员');
+      rangeStart = null;
+      return;
+    }
+    const book = rehearsal.claimRange(actor, from, to);
+    notify(`${actor} 圈选第 ${from + 1}–${to + 1} 句，共领 ${book.length} 句`);
+    rangeStart = null;
+  }
+});
+

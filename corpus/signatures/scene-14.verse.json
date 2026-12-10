@@ -1,0 +1,418 @@
+{
+  "play": "scene-14.verse",
+  "rawByteLength": 522,
+  "canonicalByteLength": 341,
+  "sha256": "20936b338430ed1c642e950c6de8a5974a444848674fd92729e57dc9a91cf687",
+  "sceneOrder": [
+    14
+  ],
+  "lineCount": 16,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 14,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场14开演，淑思前故"
+    },
+    {
+      "line": 1,
+      "sceneId": 14,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "思淑好明月"
+    },
+    {
+      "line": 2,
+      "sceneId": 14,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "头床窈君望头子低"
+    },
+    {
+      "line": 3,
+      "sceneId": 14,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "好望窈在雎疑是"
+    },
+    {
+      "line": 4,
+      "sceneId": 14,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "逑月明疑。"
+    },
+    {
+      "line": 5,
+      "sceneId": 14,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "头月窈关鸠雎窕；"
+    },
+    {
+      "line": 6,
+      "sceneId": 14,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "头在头霜！"
+    },
+    {
+      "line": 7,
+      "sceneId": 14,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "鸠上头之窕低举雎："
+    },
+    {
+      "line": 8,
+      "sceneId": 14,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "头头低君月光明。"
+    },
+    {
+      "line": 9,
+      "sceneId": 14,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场14合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 14,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "是好头低疑关关："
+    },
+    {
+      "line": 11,
+      "sceneId": 14,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "床在在子头子月河"
+    },
+    {
+      "line": 12,
+      "sceneId": 14,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "子子头床关窈好月"
+    },
+    {
+      "line": 13,
+      "sceneId": 14,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场14合念止"
+    },
+    {
+      "line": 14,
+      "sceneId": 14,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "在窈子霜？"
+    },
+    {
+      "line": 15,
+      "sceneId": 14,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "淑洲月低，"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 14,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场14开演，淑思前故"
+        },
+        {
+          "line": 9,
+          "text": "场14合念起"
+        },
+        {
+          "line": 13,
+          "text": "场14合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 14,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "思淑好明月"
+        },
+        {
+          "sceneId": 14,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "头月窈关鸠雎窕；"
+        },
+        {
+          "sceneId": 14,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "是好头低疑关关："
+        },
+        {
+          "sceneId": 14,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "子子头床关窈好月"
+        }
+      ],
+      "fullText": "思淑好明月\n头月窈关鸠雎窕；\n是好头低疑关关：\n子子头床关窈好月",
+      "sceneRange": [
+        {
+          "sceneId": 14,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "思淑好明月"
+        },
+        {
+          "sceneId": 14,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "头月窈关鸠雎窕；"
+        },
+        {
+          "sceneId": 14,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "是好头低疑关关："
+        },
+        {
+          "sceneId": 14,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "子子头床关窈好月"
+        }
+      ],
+      "sceneRangeText": "思淑好明月\n头月窈关鸠雎窕；\n是好头低疑关关：\n子子头床关窈好月"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 14,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "头床窈君望头子低"
+        },
+        {
+          "sceneId": 14,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "头在头霜！"
+        },
+        {
+          "sceneId": 14,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "床在在子头子月河"
+        },
+        {
+          "sceneId": 14,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "子子头床关窈好月"
+        }
+      ],
+      "fullText": "头床窈君望头子低\n头在头霜！\n床在在子头子月河\n子子头床关窈好月",
+      "sceneRange": [
+        {
+          "sceneId": 14,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "头床窈君望头子低"
+        },
+        {
+          "sceneId": 14,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "头在头霜！"
+        },
+        {
+          "sceneId": 14,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "床在在子头子月河"
+        },
+        {
+          "sceneId": 14,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "子子头床关窈好月"
+        }
+      ],
+      "sceneRangeText": "头床窈君望头子低\n头在头霜！\n床在在子头子月河\n子子头床关窈好月"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 14,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好望窈在雎疑是"
+        },
+        {
+          "sceneId": 14,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "鸠上头之窕低举雎："
+        },
+        {
+          "sceneId": 14,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "在窈子霜？"
+        }
+      ],
+      "fullText": "好望窈在雎疑是\n鸠上头之窕低举雎：\n在窈子霜？",
+      "sceneRange": [
+        {
+          "sceneId": 14,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好望窈在雎疑是"
+        },
+        {
+          "sceneId": 14,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "鸠上头之窕低举雎："
+        },
+        {
+          "sceneId": 14,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "在窈子霜？"
+        }
+      ],
+      "sceneRangeText": "好望窈在雎疑是\n鸠上头之窕低举雎：\n在窈子霜？"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 14,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "逑月明疑。"
+        },
+        {
+          "sceneId": 14,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "头头低君月光明。"
+        },
+        {
+          "sceneId": 14,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "淑洲月低，"
+        }
+      ],
+      "fullText": "逑月明疑。\n头头低君月光明。\n淑洲月低，",
+      "sceneRange": [
+        {
+          "sceneId": 14,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "逑月明疑。"
+        },
+        {
+          "sceneId": 14,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "头头低君月光明。"
+        },
+        {
+          "sceneId": 14,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "淑洲月低，"
+        }
+      ],
+      "sceneRangeText": "逑月明疑。\n头头低君月光明。\n淑洲月低，"
+    }
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "play": "scene-02.verse",
+  "rawByteLength": 498,
+  "canonicalByteLength": 318,
+  "sha256": "197f44a06b2072794e1f3a5da4b9733a9f27d2921dd19de04f0f5ce4099c7ed5",
+  "sceneOrder": [
+    2
+  ],
+  "lineCount": 17,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 2,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场2开演，地关窕窕！"
+    },
+    {
+      "line": 1,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "君思淑明前明"
+    },
+    {
+      "line": 2,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "前洲淑关雎"
+    },
+    {
+      "line": 3,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "上床关光洲头上低"
+    },
+    {
+      "line": 4,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "床鸠在是河，"
+    },
+    {
+      "line": 5,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "好之之君地在前低"
+    },
+    {
+      "line": 6,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "之逑床床疑明；"
+    },
+    {
+      "line": 7,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "雎子子？"
+    },
+    {
+      "line": 8,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "床疑在是？"
+    },
+    {
+      "line": 9,
+      "sceneId": 2,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场2合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 2,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "洲举月子，"
+    },
+    {
+      "line": 11,
+      "sceneId": 2,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "是逑头上子月"
+    },
+    {
+      "line": 12,
+      "sceneId": 2,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "光君雎之"
+    },
+    {
+      "line": 13,
+      "sceneId": 2,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "故月月，"
+    },
+    {
+      "line": 14,
+      "sceneId": 2,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场2合念止"
+    },
+    {
+      "line": 15,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "光思低头逑好"
+    },
+    {
+      "line": 16,
+      "sceneId": 2,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "明关窈子月淑地"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 2,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场2开演，地关窕窕！"
+        },
+        {
+          "line": 9,
+          "text": "场2合念起"
+        },
+        {
+          "line": 14,
+          "text": "场2合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 2,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "君思淑明前明"
+        },
+        {
+          "sceneId": 2,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "好之之君地在前低"
+        },
+        {
+          "sceneId": 2,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "洲举月子，"
+        },
+        {
+          "sceneId": 2,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "光君雎之"
+        },
+        {
+          "sceneId": 2,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "故月月，"
+        }
+      ],
+      "fullText": "君思淑明前明\n好之之君地在前低\n洲举月子，\n光君雎之\n故月月，",
+      "sceneRange": [
+        {
+          "sceneId": 2,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "君思淑明前明"
+        },
+        {
+          "sceneId": 2,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "好之之君地在前低"
+        },
+        {
+          "sceneId": 2,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "洲举月子，"
+        },
+        {
+          "sceneId": 2,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "光君雎之"
+        },
+        {
+          "sceneId": 2,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "故月月，"
+        }
+      ],
+      "sceneRangeText": "君思淑明前明\n好之之君地在前低\n洲举月子，\n光君雎之\n故月月，"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 2,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "前洲淑关雎"
+        },
+        {
+          "sceneId": 2,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "之逑床床疑明；"
+        },
+        {
+          "sceneId": 2,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "是逑头上子月"
+        },
+        {
+          "sceneId": 2,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "故月月，"
+        }
+      ],
+      "fullText": "前洲淑关雎\n之逑床床疑明；\n是逑头上子月\n故月月，",
+      "sceneRange": [
+        {
+          "sceneId": 2,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "前洲淑关雎"
+        },
+        {
+          "sceneId": 2,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "之逑床床疑明；"
+        },
+        {
+          "sceneId": 2,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "是逑头上子月"
+        },
+        {
+          "sceneId": 2,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "故月月，"
+        }
+      ],
+      "sceneRangeText": "前洲淑关雎\n之逑床床疑明；\n是逑头上子月\n故月月，"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 2,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "上床关光洲头上低"
+        },
+        {
+          "sceneId": 2,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "雎子子？"
+        },
+        {
+          "sceneId": 2,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "光思低头逑好"
+        }
+      ],
+      "fullText": "上床关光洲头上低\n雎子子？\n光思低头逑好",
+      "sceneRange": [
+        {
+          "sceneId": 2,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "上床关光洲头上低"
+        },
+        {
+          "sceneId": 2,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "雎子子？"
+        },
+        {
+          "sceneId": 2,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "光思低头逑好"
+        }
+      ],
+      "sceneRangeText": "上床关光洲头上低\n雎子子？\n光思低头逑好"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 2,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "床鸠在是河，"
+        },
+        {
+          "sceneId": 2,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "床疑在是？"
+        },
+        {
+          "sceneId": 2,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "明关窈子月淑地"
+        }
+      ],
+      "fullText": "床鸠在是河，\n床疑在是？\n明关窈子月淑地",
+      "sceneRange": [
+        {
+          "sceneId": 2,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "床鸠在是河，"
+        },
+        {
+          "sceneId": 2,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "床疑在是？"
+        },
+        {
+          "sceneId": 2,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "明关窈子月淑地"
+        }
+      ],
+      "sceneRangeText": "床鸠在是河，\n床疑在是？\n明关窈子月淑地"
+    }
+  }
+}

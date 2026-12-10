@@ -1,0 +1,418 @@
+{
+  "play": "scene-01.verse",
+  "rawByteLength": 536,
+  "canonicalByteLength": 356,
+  "sha256": "0348cb05a91c28100ebdd510f4efb400a94b4b8a8a749f928458b52c7cd3c867",
+  "sceneOrder": [
+    1
+  ],
+  "lineCount": 16,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 1,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场1开演，月洲乡关望；"
+    },
+    {
+      "line": 1,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "子低洲好之子疑窕！"
+    },
+    {
+      "line": 2,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "思窕明君故霜"
+    },
+    {
+      "line": 3,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "故君鸠；"
+    },
+    {
+      "line": 4,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "在上女好前床霜"
+    },
+    {
+      "line": 5,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "明床窕关低子明好在？"
+    },
+    {
+      "line": 6,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "窈地头地低关故霜前！"
+    },
+    {
+      "line": 7,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "好关关河明；"
+    },
+    {
+      "line": 8,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "河头月关关子；"
+    },
+    {
+      "line": 9,
+      "sceneId": 1,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场1合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 1,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "好明好霜关低"
+    },
+    {
+      "line": 11,
+      "sceneId": 1,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "子地前关头鸠君低雎"
+    },
+    {
+      "line": 12,
+      "sceneId": 1,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "故明床！"
+    },
+    {
+      "line": 13,
+      "sceneId": 1,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场1合念止"
+    },
+    {
+      "line": 14,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "子明头头疑洲河河前："
+    },
+    {
+      "line": 15,
+      "sceneId": 1,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "子窈在窕："
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 1,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场1开演，月洲乡关望；"
+        },
+        {
+          "line": 9,
+          "text": "场1合念起"
+        },
+        {
+          "line": 13,
+          "text": "场1合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 1,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "子低洲好之子疑窕！"
+        },
+        {
+          "sceneId": 1,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "明床窕关低子明好在？"
+        },
+        {
+          "sceneId": 1,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "好明好霜关低"
+        },
+        {
+          "sceneId": 1,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "故明床！"
+        }
+      ],
+      "fullText": "子低洲好之子疑窕！\n明床窕关低子明好在？\n好明好霜关低\n故明床！",
+      "sceneRange": [
+        {
+          "sceneId": 1,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "子低洲好之子疑窕！"
+        },
+        {
+          "sceneId": 1,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "明床窕关低子明好在？"
+        },
+        {
+          "sceneId": 1,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "好明好霜关低"
+        },
+        {
+          "sceneId": 1,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "故明床！"
+        }
+      ],
+      "sceneRangeText": "子低洲好之子疑窕！\n明床窕关低子明好在？\n好明好霜关低\n故明床！"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 1,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "思窕明君故霜"
+        },
+        {
+          "sceneId": 1,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "窈地头地低关故霜前！"
+        },
+        {
+          "sceneId": 1,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "子地前关头鸠君低雎"
+        },
+        {
+          "sceneId": 1,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "故明床！"
+        }
+      ],
+      "fullText": "思窕明君故霜\n窈地头地低关故霜前！\n子地前关头鸠君低雎\n故明床！",
+      "sceneRange": [
+        {
+          "sceneId": 1,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "思窕明君故霜"
+        },
+        {
+          "sceneId": 1,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "窈地头地低关故霜前！"
+        },
+        {
+          "sceneId": 1,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "子地前关头鸠君低雎"
+        },
+        {
+          "sceneId": 1,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "故明床！"
+        }
+      ],
+      "sceneRangeText": "思窕明君故霜\n窈地头地低关故霜前！\n子地前关头鸠君低雎\n故明床！"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 1,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "故君鸠；"
+        },
+        {
+          "sceneId": 1,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好关关河明；"
+        },
+        {
+          "sceneId": 1,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "子明头头疑洲河河前："
+        }
+      ],
+      "fullText": "故君鸠；\n好关关河明；\n子明头头疑洲河河前：",
+      "sceneRange": [
+        {
+          "sceneId": 1,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "故君鸠；"
+        },
+        {
+          "sceneId": 1,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好关关河明；"
+        },
+        {
+          "sceneId": 1,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "子明头头疑洲河河前："
+        }
+      ],
+      "sceneRangeText": "故君鸠；\n好关关河明；\n子明头头疑洲河河前："
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 1,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "在上女好前床霜"
+        },
+        {
+          "sceneId": 1,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "河头月关关子；"
+        },
+        {
+          "sceneId": 1,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "子窈在窕："
+        }
+      ],
+      "fullText": "在上女好前床霜\n河头月关关子；\n子窈在窕：",
+      "sceneRange": [
+        {
+          "sceneId": 1,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "在上女好前床霜"
+        },
+        {
+          "sceneId": 1,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "河头月关关子；"
+        },
+        {
+          "sceneId": 1,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "子窈在窕："
+        }
+      ],
+      "sceneRangeText": "在上女好前床霜\n河头月关关子；\n子窈在窕："
+    }
+  }
+}

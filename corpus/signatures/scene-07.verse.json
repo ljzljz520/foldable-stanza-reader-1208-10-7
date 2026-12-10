@@ -1,0 +1,442 @@
+{
+  "play": "scene-07.verse",
+  "rawByteLength": 516,
+  "canonicalByteLength": 336,
+  "sha256": "45cd94911ebd29d3080c650e23e7d4280e5dfc520662fd5ceb572f20ef96bacb",
+  "sceneOrder": [
+    7
+  ],
+  "lineCount": 17,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 7,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场7开演，逑明乡望头淑在！"
+    },
+    {
+      "line": 1,
+      "sceneId": 7,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "床在望月霜；"
+    },
+    {
+      "line": 2,
+      "sceneId": 7,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "低关故头"
+    },
+    {
+      "line": 3,
+      "sceneId": 7,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "鸠好思"
+    },
+    {
+      "line": 4,
+      "sceneId": 7,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "关淑月"
+    },
+    {
+      "line": 5,
+      "sceneId": 7,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "地关逑明明头之头；"
+    },
+    {
+      "line": 6,
+      "sceneId": 7,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "在女子关关上望淑窈！"
+    },
+    {
+      "line": 7,
+      "sceneId": 7,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "好思思举关子子"
+    },
+    {
+      "line": 8,
+      "sceneId": 7,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "君头月关好？"
+    },
+    {
+      "line": 9,
+      "sceneId": 7,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场7合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 7,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "低明头？"
+    },
+    {
+      "line": 11,
+      "sceneId": 7,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "洲好洲低："
+    },
+    {
+      "line": 12,
+      "sceneId": 7,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "头乡光床"
+    },
+    {
+      "line": 13,
+      "sceneId": 7,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "低在故上好之"
+    },
+    {
+      "line": 14,
+      "sceneId": 7,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场7合念止"
+    },
+    {
+      "line": 15,
+      "sceneId": 7,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "窕举地女逑明？"
+    },
+    {
+      "line": 16,
+      "sceneId": 7,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "低霜疑之思故君疑在，"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 7,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场7开演，逑明乡望头淑在！"
+        },
+        {
+          "line": 9,
+          "text": "场7合念起"
+        },
+        {
+          "line": 14,
+          "text": "场7合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 7,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "床在望月霜；"
+        },
+        {
+          "sceneId": 7,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "地关逑明明头之头；"
+        },
+        {
+          "sceneId": 7,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "低明头？"
+        },
+        {
+          "sceneId": 7,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "头乡光床"
+        },
+        {
+          "sceneId": 7,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "低在故上好之"
+        }
+      ],
+      "fullText": "床在望月霜；\n地关逑明明头之头；\n低明头？\n头乡光床\n低在故上好之",
+      "sceneRange": [
+        {
+          "sceneId": 7,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "床在望月霜；"
+        },
+        {
+          "sceneId": 7,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "地关逑明明头之头；"
+        },
+        {
+          "sceneId": 7,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "低明头？"
+        },
+        {
+          "sceneId": 7,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "头乡光床"
+        },
+        {
+          "sceneId": 7,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "低在故上好之"
+        }
+      ],
+      "sceneRangeText": "床在望月霜；\n地关逑明明头之头；\n低明头？\n头乡光床\n低在故上好之"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 7,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "低关故头"
+        },
+        {
+          "sceneId": 7,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "在女子关关上望淑窈！"
+        },
+        {
+          "sceneId": 7,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "洲好洲低："
+        },
+        {
+          "sceneId": 7,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "低在故上好之"
+        }
+      ],
+      "fullText": "低关故头\n在女子关关上望淑窈！\n洲好洲低：\n低在故上好之",
+      "sceneRange": [
+        {
+          "sceneId": 7,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "低关故头"
+        },
+        {
+          "sceneId": 7,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "在女子关关上望淑窈！"
+        },
+        {
+          "sceneId": 7,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "洲好洲低："
+        },
+        {
+          "sceneId": 7,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "低在故上好之"
+        }
+      ],
+      "sceneRangeText": "低关故头\n在女子关关上望淑窈！\n洲好洲低：\n低在故上好之"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 7,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "鸠好思"
+        },
+        {
+          "sceneId": 7,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好思思举关子子"
+        },
+        {
+          "sceneId": 7,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "窕举地女逑明？"
+        }
+      ],
+      "fullText": "鸠好思\n好思思举关子子\n窕举地女逑明？",
+      "sceneRange": [
+        {
+          "sceneId": 7,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "鸠好思"
+        },
+        {
+          "sceneId": 7,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好思思举关子子"
+        },
+        {
+          "sceneId": 7,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "窕举地女逑明？"
+        }
+      ],
+      "sceneRangeText": "鸠好思\n好思思举关子子\n窕举地女逑明？"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 7,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "关淑月"
+        },
+        {
+          "sceneId": 7,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "君头月关好？"
+        },
+        {
+          "sceneId": 7,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "低霜疑之思故君疑在，"
+        }
+      ],
+      "fullText": "关淑月\n君头月关好？\n低霜疑之思故君疑在，",
+      "sceneRange": [
+        {
+          "sceneId": 7,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "关淑月"
+        },
+        {
+          "sceneId": 7,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "君头月关好？"
+        },
+        {
+          "sceneId": 7,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "低霜疑之思故君疑在，"
+        }
+      ],
+      "sceneRangeText": "关淑月\n君头月关好？\n低霜疑之思故君疑在，"
+    }
+  }
+}

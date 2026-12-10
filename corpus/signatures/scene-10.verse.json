@@ -1,0 +1,466 @@
+{
+  "play": "scene-10.verse",
+  "rawByteLength": 560,
+  "canonicalByteLength": 379,
+  "sha256": "3a6667ccef1f92e9e99aa87988df2731b4701b5704321e4c14b79a8b05a24318",
+  "sceneOrder": [
+    10
+  ],
+  "lineCount": 18,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 10,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场10开演，是地淑明女头头举举？"
+    },
+    {
+      "line": 1,
+      "sceneId": 10,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "淑是逑："
+    },
+    {
+      "line": 2,
+      "sceneId": 10,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "子故疑好明洲。"
+    },
+    {
+      "line": 3,
+      "sceneId": 10,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "头女鸠明之举？"
+    },
+    {
+      "line": 4,
+      "sceneId": 10,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "关故地窈前月之"
+    },
+    {
+      "line": 5,
+      "sceneId": 10,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "乡光河君君窈头头前："
+    },
+    {
+      "line": 6,
+      "sceneId": 10,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "乡逑头低淑子低月鸠"
+    },
+    {
+      "line": 7,
+      "sceneId": 10,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "乡举窕"
+    },
+    {
+      "line": 8,
+      "sceneId": 10,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "地逑窈逑地是举；"
+    },
+    {
+      "line": 9,
+      "sceneId": 10,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场10合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 10,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "洲地乡故月光"
+    },
+    {
+      "line": 11,
+      "sceneId": 10,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "低是子地，"
+    },
+    {
+      "line": 12,
+      "sceneId": 10,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "前之明"
+    },
+    {
+      "line": 13,
+      "sceneId": 10,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "明之是洲，"
+    },
+    {
+      "line": 14,
+      "sceneId": 10,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "在疑举"
+    },
+    {
+      "line": 15,
+      "sceneId": 10,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场10合念止"
+    },
+    {
+      "line": 16,
+      "sceneId": 10,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "头床关女子女窕在举"
+    },
+    {
+      "line": 17,
+      "sceneId": 10,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "关举女子地头君故；"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 10,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场10开演，是地淑明女头头举举？"
+        },
+        {
+          "line": 9,
+          "text": "场10合念起"
+        },
+        {
+          "line": 15,
+          "text": "场10合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 10,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "淑是逑："
+        },
+        {
+          "sceneId": 10,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "乡光河君君窈头头前："
+        },
+        {
+          "sceneId": 10,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "洲地乡故月光"
+        },
+        {
+          "sceneId": 10,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "前之明"
+        },
+        {
+          "sceneId": 10,
+          "line": 14,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "在疑举"
+        }
+      ],
+      "fullText": "淑是逑：\n乡光河君君窈头头前：\n洲地乡故月光\n前之明\n在疑举",
+      "sceneRange": [
+        {
+          "sceneId": 10,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "淑是逑："
+        },
+        {
+          "sceneId": 10,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "乡光河君君窈头头前："
+        },
+        {
+          "sceneId": 10,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "洲地乡故月光"
+        },
+        {
+          "sceneId": 10,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "前之明"
+        },
+        {
+          "sceneId": 10,
+          "line": 14,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "在疑举"
+        }
+      ],
+      "sceneRangeText": "淑是逑：\n乡光河君君窈头头前：\n洲地乡故月光\n前之明\n在疑举"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 10,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "子故疑好明洲。"
+        },
+        {
+          "sceneId": 10,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "乡逑头低淑子低月鸠"
+        },
+        {
+          "sceneId": 10,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "低是子地，"
+        },
+        {
+          "sceneId": 10,
+          "line": 13,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "明之是洲，"
+        },
+        {
+          "sceneId": 10,
+          "line": 14,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "在疑举"
+        }
+      ],
+      "fullText": "子故疑好明洲。\n乡逑头低淑子低月鸠\n低是子地，\n明之是洲，\n在疑举",
+      "sceneRange": [
+        {
+          "sceneId": 10,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "子故疑好明洲。"
+        },
+        {
+          "sceneId": 10,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "乡逑头低淑子低月鸠"
+        },
+        {
+          "sceneId": 10,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "低是子地，"
+        },
+        {
+          "sceneId": 10,
+          "line": 13,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "明之是洲，"
+        },
+        {
+          "sceneId": 10,
+          "line": 14,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "在疑举"
+        }
+      ],
+      "sceneRangeText": "子故疑好明洲。\n乡逑头低淑子低月鸠\n低是子地，\n明之是洲，\n在疑举"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 10,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "头女鸠明之举？"
+        },
+        {
+          "sceneId": 10,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "乡举窕"
+        },
+        {
+          "sceneId": 10,
+          "line": 16,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "头床关女子女窕在举"
+        }
+      ],
+      "fullText": "头女鸠明之举？\n乡举窕\n头床关女子女窕在举",
+      "sceneRange": [
+        {
+          "sceneId": 10,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "头女鸠明之举？"
+        },
+        {
+          "sceneId": 10,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "乡举窕"
+        },
+        {
+          "sceneId": 10,
+          "line": 16,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "头床关女子女窕在举"
+        }
+      ],
+      "sceneRangeText": "头女鸠明之举？\n乡举窕\n头床关女子女窕在举"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 10,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "关故地窈前月之"
+        },
+        {
+          "sceneId": 10,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "地逑窈逑地是举；"
+        },
+        {
+          "sceneId": 10,
+          "line": 17,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "关举女子地头君故；"
+        }
+      ],
+      "fullText": "关故地窈前月之\n地逑窈逑地是举；\n关举女子地头君故；",
+      "sceneRange": [
+        {
+          "sceneId": 10,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "关故地窈前月之"
+        },
+        {
+          "sceneId": 10,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "地逑窈逑地是举；"
+        },
+        {
+          "sceneId": 10,
+          "line": 17,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "关举女子地头君故；"
+        }
+      ],
+      "sceneRangeText": "关故地窈前月之\n地逑窈逑地是举；\n关举女子地头君故；"
+    }
+  }
+}

@@ -9,7 +9,9 @@
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "bench": "node --expose-gc benchmarks/perf.mjs",
+    "bench:roles": "node tools/claim-bench.mjs",
     "gen-corpus": "node tools/generate-corpus.mjs",
+    "gen-rehearsals": "node tools/generate-rehearsals.mjs",
     "serve-demo": "node tools/serve-demo.mjs"
   },
   "license": "MIT"

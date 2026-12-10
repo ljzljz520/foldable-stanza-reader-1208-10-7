@@ -1,0 +1,418 @@
+{
+  "play": "scene-16.verse",
+  "rawByteLength": 543,
+  "canonicalByteLength": 362,
+  "sha256": "ac3eba798e178b069278320978a314b0c9495248775e753970539b4cfb72bccc",
+  "sceneOrder": [
+    16
+  ],
+  "lineCount": 16,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 16,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场16开演，床光君地"
+    },
+    {
+      "line": 1,
+      "sceneId": 16,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "之地在？"
+    },
+    {
+      "line": 2,
+      "sceneId": 16,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "洲逑故君是乡低；"
+    },
+    {
+      "line": 3,
+      "sceneId": 16,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "逑明月？"
+    },
+    {
+      "line": 4,
+      "sceneId": 16,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "窕望窈女乡鸠疑雎霜"
+    },
+    {
+      "line": 5,
+      "sceneId": 16,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "子在明地明："
+    },
+    {
+      "line": 6,
+      "sceneId": 16,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "明洲地上君头！"
+    },
+    {
+      "line": 7,
+      "sceneId": 16,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "窈逑地低举前故逑鸠"
+    },
+    {
+      "line": 8,
+      "sceneId": 16,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "河思上头是床！"
+    },
+    {
+      "line": 9,
+      "sceneId": 16,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场16合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 16,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "窕举之君是好头洲逑"
+    },
+    {
+      "line": 11,
+      "sceneId": 16,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "子光明乡洲乡�"
+    },
+    {
+      "line": 12,
+      "sceneId": 16,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "雎乡河头头窕前是关，"
+    },
+    {
+      "line": 13,
+      "sceneId": 16,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场16合念止"
+    },
+    {
+      "line": 14,
+      "sceneId": 16,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "好床窈地月明？"
+    },
+    {
+      "line": 15,
+      "sceneId": 16,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "鸠望前淑明逑光鸠�"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 16,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场16开演，床光君地"
+        },
+        {
+          "line": 9,
+          "text": "场16合念起"
+        },
+        {
+          "line": 13,
+          "text": "场16合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 16,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "之地在？"
+        },
+        {
+          "sceneId": 16,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "子在明地明："
+        },
+        {
+          "sceneId": 16,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "窕举之君是好头洲逑"
+        },
+        {
+          "sceneId": 16,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "雎乡河头头窕前是关，"
+        }
+      ],
+      "fullText": "之地在？\n子在明地明：\n窕举之君是好头洲逑\n雎乡河头头窕前是关，",
+      "sceneRange": [
+        {
+          "sceneId": 16,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "之地在？"
+        },
+        {
+          "sceneId": 16,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "子在明地明："
+        },
+        {
+          "sceneId": 16,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "窕举之君是好头洲逑"
+        },
+        {
+          "sceneId": 16,
+          "line": 12,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "雎乡河头头窕前是关，"
+        }
+      ],
+      "sceneRangeText": "之地在？\n子在明地明：\n窕举之君是好头洲逑\n雎乡河头头窕前是关，"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 16,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "洲逑故君是乡低；"
+        },
+        {
+          "sceneId": 16,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "明洲地上君头！"
+        },
+        {
+          "sceneId": 16,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "子光明乡洲乡�"
+        },
+        {
+          "sceneId": 16,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "雎乡河头头窕前是关，"
+        }
+      ],
+      "fullText": "洲逑故君是乡低；\n明洲地上君头！\n子光明乡洲乡�\n雎乡河头头窕前是关，",
+      "sceneRange": [
+        {
+          "sceneId": 16,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "洲逑故君是乡低；"
+        },
+        {
+          "sceneId": 16,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "明洲地上君头！"
+        },
+        {
+          "sceneId": 16,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "子光明乡洲乡�"
+        },
+        {
+          "sceneId": 16,
+          "line": 12,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "雎乡河头头窕前是关，"
+        }
+      ],
+      "sceneRangeText": "洲逑故君是乡低；\n明洲地上君头！\n子光明乡洲乡�\n雎乡河头头窕前是关，"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 16,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "逑明月？"
+        },
+        {
+          "sceneId": 16,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "窈逑地低举前故逑鸠"
+        },
+        {
+          "sceneId": 16,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好床窈地月明？"
+        }
+      ],
+      "fullText": "逑明月？\n窈逑地低举前故逑鸠\n好床窈地月明？",
+      "sceneRange": [
+        {
+          "sceneId": 16,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "逑明月？"
+        },
+        {
+          "sceneId": 16,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "窈逑地低举前故逑鸠"
+        },
+        {
+          "sceneId": 16,
+          "line": 14,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "好床窈地月明？"
+        }
+      ],
+      "sceneRangeText": "逑明月？\n窈逑地低举前故逑鸠\n好床窈地月明？"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 16,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "窕望窈女乡鸠疑雎霜"
+        },
+        {
+          "sceneId": 16,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "河思上头是床！"
+        },
+        {
+          "sceneId": 16,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "鸠望前淑明逑光鸠�"
+        }
+      ],
+      "fullText": "窕望窈女乡鸠疑雎霜\n河思上头是床！\n鸠望前淑明逑光鸠�",
+      "sceneRange": [
+        {
+          "sceneId": 16,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "窕望窈女乡鸠疑雎霜"
+        },
+        {
+          "sceneId": 16,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "河思上头是床！"
+        },
+        {
+          "sceneId": 16,
+          "line": 15,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "鸠望前淑明逑光鸠�"
+        }
+      ],
+      "sceneRangeText": "窕望窈女乡鸠疑雎霜\n河思上头是床！\n鸠望前淑明逑光鸠�"
+    }
+  }
+}

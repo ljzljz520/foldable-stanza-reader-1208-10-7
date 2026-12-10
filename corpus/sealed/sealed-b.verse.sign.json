@@ -1,0 +1,209 @@
+{
+  "play": "sealed-b",
+  "rawByteLength": 278,
+  "canonicalByteLength": 133,
+  "sha256": "5a59507fc48bec79d905c74f7e9335f8513cde3350e85a821d03708bf62fe426",
+  "sceneOrder": [
+    5,
+    6
+  ],
+  "lineCount": 8,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 5,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "灯暗，鼓声起"
+    },
+    {
+      "line": 1,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "程七独白一段"
+    },
+    {
+      "line": 2,
+      "sceneId": 5,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "白露自语"
+    },
+    {
+      "line": 3,
+      "sceneId": 5,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "白露与己合念"
+    },
+    {
+      "line": 4,
+      "sceneId": 5,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "仍是一人收尾"
+    },
+    {
+      "line": 5,
+      "sceneId": 6,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "灯复明"
+    },
+    {
+      "line": 6,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "此角无人挂名"
+    },
+    {
+      "line": 7,
+      "sceneId": 6,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "白露作结"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 5,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "灯暗，鼓声起"
+        }
+      ]
+    },
+    {
+      "sceneId": 6,
+      "sceneIndex": 1,
+      "lines": [
+        {
+          "line": 5,
+          "text": "灯复明"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [],
+      "fullText": "",
+      "sceneRange": [],
+      "sceneRangeText": ""
+    },
+    "柳三": {
+      "full": [],
+      "fullText": "",
+      "sceneRange": [],
+      "sceneRangeText": ""
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 5,
+          "line": 2,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "白露自语"
+        },
+        {
+          "sceneId": 5,
+          "line": 3,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "白露与己合念"
+        },
+        {
+          "sceneId": 5,
+          "line": 4,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "仍是一人收尾"
+        },
+        {
+          "sceneId": 6,
+          "line": 7,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "白露作结"
+        }
+      ],
+      "fullText": "白露自语\n白露与己合念\n仍是一人收尾\n白露作结",
+      "sceneRange": [
+        {
+          "sceneId": 5,
+          "line": 2,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "白露自语"
+        },
+        {
+          "sceneId": 5,
+          "line": 3,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "白露与己合念"
+        },
+        {
+          "sceneId": 5,
+          "line": 4,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "仍是一人收尾"
+        },
+        {
+          "sceneId": 6,
+          "line": 7,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "白露作结"
+        }
+      ],
+      "sceneRangeText": "白露自语\n白露与己合念\n仍是一人收尾\n白露作结"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 5,
+          "line": 1,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "程七独白一段"
+        }
+      ],
+      "fullText": "程七独白一段",
+      "sceneRange": [
+        {
+          "sceneId": 5,
+          "line": 1,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "程七独白一段"
+        }
+      ],
+      "sceneRangeText": "程七独白一段"
+    }
+  }
+}

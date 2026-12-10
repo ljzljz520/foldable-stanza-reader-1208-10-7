@@ -19,6 +19,16 @@
       .jump { color: #06c; cursor: pointer; text-decoration: underline; }
       .flash { background: #fff3bf; }
       #toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: #222; color: #fff; padding: 6px 12px; border-radius: 6px; font-size: 13px; opacity: 0; transition: opacity .2s; }
+      #rehearsal { grid-column: 1 / -1; }
+      #rehearsal .layout { display: grid; grid-template-columns: 1.1fr 1fr 1.4fr; gap: 12px; }
+      #rehearsal .dir-block { margin-bottom: 8px; }
+      .dir-line { font-style: italic; padding-left: 8px; border-left: 3px solid #d0a; }
+      .book { border: 1px dashed #aaa; border-radius: 6px; padding: 8px; min-height: 8em; }
+      .book-line { cursor: pointer; padding: 2px 4px; border-radius: 4px; }
+      .book-line:hover { background: #eef; }
+      .kind-solo { border-left: 3px solid #3a7; }
+      .kind-chorus { border-left: 3px solid #37a; }
+      .kind-tail { border-left: 3px solid #a37; background: #fdf0fa; }
     </style>
   </head>
   <body>
@@ -40,6 +50,28 @@
         <button data-action="copyAll">复制整卷</button>
       </div>
       <div class="list"></div>
+    </section>
+    <section id="rehearsal">
+      <h2>角色领词 —— 独念 / 合念 / 舞台提示</h2>
+      <div class="toolbar">
+        <label class="meta" for="actor-pick">领取演员：</label>
+        <select id="actor-pick" class="actor-pick"></select>
+        <span class="meta">点两句台词可圈选段落领取；换演员后旧词本保持原授权</span>
+      </div>
+      <div class="layout">
+        <div>
+          <h2>舞台提示（单列）</h2>
+          <div class="directions"></div>
+        </div>
+        <div>
+          <h2>各幕角色分配</h2>
+          <div class="roster"></div>
+        </div>
+        <div>
+          <h2>演员词本</h2>
+          <div class="book"></div>
+        </div>
+      </div>
     </section>
     <div id="toast"></div>
     <script type="module" src="./app.mjs"></script>

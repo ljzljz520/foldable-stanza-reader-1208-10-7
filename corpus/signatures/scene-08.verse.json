@@ -1,0 +1,442 @@
+{
+  "play": "scene-08.verse",
+  "rawByteLength": 588,
+  "canonicalByteLength": 408,
+  "sha256": "94ab6862c653ce8a63dd43f1834f07674c94eebe716d5d344bb9d478176ce87e",
+  "sceneOrder": [
+    8
+  ],
+  "lineCount": 17,
+  "lines": [
+    {
+      "line": 0,
+      "sceneId": 8,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场8开演，思地鸠床月举是床关，�"
+    },
+    {
+      "line": 1,
+      "sceneId": 8,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "河头窕明"
+    },
+    {
+      "line": 2,
+      "sceneId": 8,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "月河明关头女："
+    },
+    {
+      "line": 3,
+      "sceneId": 8,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "乡明头疑子洲床"
+    },
+    {
+      "line": 4,
+      "sceneId": 8,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "窕霜地思故窕疑！"
+    },
+    {
+      "line": 5,
+      "sceneId": 8,
+      "kind": "solo",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "举明疑床子疑乡望霜："
+    },
+    {
+      "line": 6,
+      "sceneId": 8,
+      "kind": "solo",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "窈思女光前在前�"
+    },
+    {
+      "line": 7,
+      "sceneId": 8,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "头关光雎故月光是床："
+    },
+    {
+      "line": 8,
+      "sceneId": 8,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "淑窈上床明明霜故窈。�"
+    },
+    {
+      "line": 9,
+      "sceneId": 8,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场8合念起"
+    },
+    {
+      "line": 10,
+      "sceneId": 8,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "思霜淑地窕低望！�"
+    },
+    {
+      "line": 11,
+      "sceneId": 8,
+      "kind": "chorus",
+      "roleA": 2,
+      "roleB": -1,
+      "text": "光明君女淑窕女上明"
+    },
+    {
+      "line": 12,
+      "sceneId": 8,
+      "kind": "chorus",
+      "roleA": 1,
+      "roleB": -1,
+      "text": "光洲霜明关关！"
+    },
+    {
+      "line": 13,
+      "sceneId": 8,
+      "kind": "tail",
+      "roleA": 1,
+      "roleB": 2,
+      "text": "君床光河疑；�"
+    },
+    {
+      "line": 14,
+      "sceneId": 8,
+      "kind": "direction",
+      "roleA": -1,
+      "roleB": -1,
+      "text": "场8合念止"
+    },
+    {
+      "line": 15,
+      "sceneId": 8,
+      "kind": "solo",
+      "roleA": 3,
+      "roleB": -1,
+      "text": "思举关乡，"
+    },
+    {
+      "line": 16,
+      "sceneId": 8,
+      "kind": "solo",
+      "roleA": 4,
+      "roleB": -1,
+      "text": "雎疑乡"
+    }
+  ],
+  "directions": [
+    {
+      "sceneId": 8,
+      "sceneIndex": 0,
+      "lines": [
+        {
+          "line": 0,
+          "text": "场8开演，思地鸠床月举是床关，�"
+        },
+        {
+          "line": 9,
+          "text": "场8合念起"
+        },
+        {
+          "line": 14,
+          "text": "场8合念止"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "沈砚": {
+      "full": [
+        {
+          "sceneId": 8,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "河头窕明"
+        },
+        {
+          "sceneId": 8,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "举明疑床子疑乡望霜："
+        },
+        {
+          "sceneId": 8,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "思霜淑地窕低望！�"
+        },
+        {
+          "sceneId": 8,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "光洲霜明关关！"
+        },
+        {
+          "sceneId": 8,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "君床光河疑；�"
+        }
+      ],
+      "fullText": "河头窕明\n举明疑床子疑乡望霜：\n思霜淑地窕低望！�\n光洲霜明关关！\n君床光河疑；�",
+      "sceneRange": [
+        {
+          "sceneId": 8,
+          "line": 1,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "河头窕明"
+        },
+        {
+          "sceneId": 8,
+          "line": 5,
+          "kind": "solo",
+          "role": 1,
+          "shared": false,
+          "text": "举明疑床子疑乡望霜："
+        },
+        {
+          "sceneId": 8,
+          "line": 10,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "思霜淑地窕低望！�"
+        },
+        {
+          "sceneId": 8,
+          "line": 12,
+          "kind": "chorus",
+          "role": 1,
+          "shared": false,
+          "text": "光洲霜明关关！"
+        },
+        {
+          "sceneId": 8,
+          "line": 13,
+          "kind": "tail",
+          "role": 1,
+          "shared": true,
+          "text": "君床光河疑；�"
+        }
+      ],
+      "sceneRangeText": "河头窕明\n举明疑床子疑乡望霜：\n思霜淑地窕低望！�\n光洲霜明关关！\n君床光河疑；�"
+    },
+    "柳三": {
+      "full": [
+        {
+          "sceneId": 8,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "月河明关头女："
+        },
+        {
+          "sceneId": 8,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "窈思女光前在前�"
+        },
+        {
+          "sceneId": 8,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "光明君女淑窕女上明"
+        },
+        {
+          "sceneId": 8,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "君床光河疑；�"
+        }
+      ],
+      "fullText": "月河明关头女：\n窈思女光前在前�\n光明君女淑窕女上明\n君床光河疑；�",
+      "sceneRange": [
+        {
+          "sceneId": 8,
+          "line": 2,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "月河明关头女："
+        },
+        {
+          "sceneId": 8,
+          "line": 6,
+          "kind": "solo",
+          "role": 2,
+          "shared": false,
+          "text": "窈思女光前在前�"
+        },
+        {
+          "sceneId": 8,
+          "line": 11,
+          "kind": "chorus",
+          "role": 2,
+          "shared": false,
+          "text": "光明君女淑窕女上明"
+        },
+        {
+          "sceneId": 8,
+          "line": 13,
+          "kind": "tail",
+          "role": 2,
+          "shared": true,
+          "text": "君床光河疑；�"
+        }
+      ],
+      "sceneRangeText": "月河明关头女：\n窈思女光前在前�\n光明君女淑窕女上明\n君床光河疑；�"
+    },
+    "白露": {
+      "full": [
+        {
+          "sceneId": 8,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "乡明头疑子洲床"
+        },
+        {
+          "sceneId": 8,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "头关光雎故月光是床："
+        },
+        {
+          "sceneId": 8,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "思举关乡，"
+        }
+      ],
+      "fullText": "乡明头疑子洲床\n头关光雎故月光是床：\n思举关乡，",
+      "sceneRange": [
+        {
+          "sceneId": 8,
+          "line": 3,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "乡明头疑子洲床"
+        },
+        {
+          "sceneId": 8,
+          "line": 7,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "头关光雎故月光是床："
+        },
+        {
+          "sceneId": 8,
+          "line": 15,
+          "kind": "solo",
+          "role": 3,
+          "shared": false,
+          "text": "思举关乡，"
+        }
+      ],
+      "sceneRangeText": "乡明头疑子洲床\n头关光雎故月光是床：\n思举关乡，"
+    },
+    "程七": {
+      "full": [
+        {
+          "sceneId": 8,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "窕霜地思故窕疑！"
+        },
+        {
+          "sceneId": 8,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "淑窈上床明明霜故窈。�"
+        },
+        {
+          "sceneId": 8,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "雎疑乡"
+        }
+      ],
+      "fullText": "窕霜地思故窕疑！\n淑窈上床明明霜故窈。�\n雎疑乡",
+      "sceneRange": [
+        {
+          "sceneId": 8,
+          "line": 4,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "窕霜地思故窕疑！"
+        },
+        {
+          "sceneId": 8,
+          "line": 8,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "淑窈上床明明霜故窈。�"
+        },
+        {
+          "sceneId": 8,
+          "line": 16,
+          "kind": "solo",
+          "role": 4,
+          "shared": false,
+          "text": "雎疑乡"
+        }
+      ],
+      "sceneRangeText": "窕霜地思故窕疑！\n淑窈上床明明霜故窈。�\n雎疑乡"
+    }
+  }
+}
