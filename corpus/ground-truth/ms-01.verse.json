@@ -1,0 +1,118 @@
+{
+  "manuscript": "ms-01.verse",
+  "rawByteLength": 149,
+  "canonicalByteLength": 114,
+  "sha256": "4f4579e08cd5c46cc8ca6e3d885156a11ee38167d38a9e961fd1fa7e97751130",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 57,
+      "lineCount": 3,
+      "lastChar": "，",
+      "text": "春眠不觉晓，\n处处闻啼鸟。\n夜来风雨声，\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 57,
+      "canonicalEnd": 76,
+      "lineCount": 1,
+      "lastChar": "。",
+      "text": "花落知多少。\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 76,
+      "canonicalEnd": 114,
+      "lineCount": 2,
+      "lastChar": "。",
+      "text": "白日依山尽，\n黄河入海流。\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "SPLIT",
+      "id": 2,
+      "start": 64,
+      "end": 75
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 94,
+      "end": 99
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 99,
+      "end": 106
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 144,
+      "end": 149
+    }
+  ],
+  "splits": [
+    {
+      "atId": 1,
+      "newId": 2,
+      "byteOffset": 57
+    }
+  ],
+  "intendedSplit": {
+    "sourceId": 1,
+    "newId": 2,
+    "rawMarkerByteOffset": 64,
+    "canonicalByteOffset": 57,
+    "before": [
+      {
+        "id": 1,
+        "spansCanonical": [
+          0,
+          76
+        ]
+      },
+      {
+        "id": 3,
+        "note": "following stanza, untouched"
+      }
+    ],
+    "after": [
+      {
+        "id": 1,
+        "spansCanonical": [
+          0,
+          57
+        ]
+      },
+      {
+        "id": 2,
+        "spansCanonical": [
+          57,
+          76
+        ]
+      },
+      {
+        "id": 3,
+        "note": "following stanza, untouched"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "manuscript": "ms-03.verse",
+  "rawByteLength": 253,
+  "canonicalByteLength": 229,
+  "sha256": "2888e4638901ab48cd93839be79a07fc3a3cd5ecb2f488080645e7d54166aa3b",
+  "proofreadStanzaOrder": [
+    1,
+    2
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 125,
+      "lineCount": 5,
+      "lastChar": "。",
+      "text": "关窈望好洲窈窕望鸠；\n头霜女床头河乡？\n关逑逑关鸠光之关是月\n低女鸠关：\n乡是窈乡窕淑。\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 125,
+      "canonicalEnd": 229,
+      "lineCount": 5,
+      "lastChar": "；",
+      "text": "光子头雎月君窕窕好\n雎地低！\n光子地月举低月\n明好故月前洲好淑？\n床低头；\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 132,
+      "end": 137
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 137,
+      "end": 144
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 248,
+      "end": 253
+    }
+  ],
+  "splits": []
+}

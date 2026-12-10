@@ -1,0 +1,101 @@
+{
+  "manuscript": "ms-12.verse",
+  "rawByteLength": 374,
+  "canonicalByteLength": 326,
+  "sha256": "a83edd95516207619725899896aa7a819a8efca76503e958c96f7d58a35bccc8",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 63,
+      "lineCount": 3,
+      "lastChar": "。",
+      "text": "淑前河明：�\n在举雎窕月鸠头窈君\n是窕前乡。\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 63,
+      "canonicalEnd": 125,
+      "lineCount": 2,
+      "lastChar": "；",
+      "text": "关在雎明上好之：�\n霜河前前关霜上思地明；\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 125,
+      "canonicalEnd": 253,
+      "lineCount": 5,
+      "lastChar": "。",
+      "text": "雎窈床光好月月：�\n淑明窈君上月举故，\n低头关！�\n明淑在思上月是鸠？\n上月淑子君子洲光。\n"
+    },
+    {
+      "order": 3,
+      "id": 4,
+      "canonicalStart": 253,
+      "canonicalEnd": 326,
+      "lineCount": 4,
+      "lastChar": "，",
+      "text": "故窈头；\n鸠故君上明窈明床�\n好月头乡\n子床床光光，\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 70,
+      "end": 75
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 75,
+      "end": 82
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 144,
+      "end": 149
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 149,
+      "end": 156
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 284,
+      "end": 289
+    },
+    {
+      "kind": "S",
+      "id": 4,
+      "start": 289,
+      "end": 296
+    },
+    {
+      "kind": "E",
+      "id": 4,
+      "start": 369,
+      "end": 374
+    }
+  ],
+  "splits": []
+}

@@ -1,0 +1,101 @@
+{
+  "manuscript": "ms-31.verse",
+  "rawByteLength": 386,
+  "canonicalByteLength": 338,
+  "sha256": "25df273f8d470dbd00561ea509fbc3579143d40bbacc672c83c23895cbdbc9a0",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 74,
+      "lineCount": 5,
+      "lastChar": "在",
+      "text": "明月关？\n是逑雎月君床女\n地床君明地鸠\n望在地\n望望在\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 74,
+      "canonicalEnd": 187,
+      "lineCount": 5,
+      "lastChar": "？",
+      "text": "故明光床思洲头！\n头低君明：\n乡望是？\n窈明上月故君地河地好\n窕子乡光窈关低光？\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 187,
+      "canonicalEnd": 238,
+      "lineCount": 3,
+      "lastChar": "：",
+      "text": "乡关望床：\n月好明\n思之头头雎在窕：\n"
+    },
+    {
+      "order": 3,
+      "id": 4,
+      "canonicalStart": 238,
+      "canonicalEnd": 338,
+      "lineCount": 4,
+      "lastChar": "关",
+      "text": "窈疑在雎思望！\n鸠鸠床故河鸠明女举好\n逑鸠月故君月在？\n河鸠淑疑乡望关\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 81,
+      "end": 86
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 86,
+      "end": 93
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 206,
+      "end": 211
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 211,
+      "end": 218
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 269,
+      "end": 274
+    },
+    {
+      "kind": "S",
+      "id": 4,
+      "start": 274,
+      "end": 281
+    },
+    {
+      "kind": "E",
+      "id": 4,
+      "start": 381,
+      "end": 386
+    }
+  ],
+  "splits": []
+}

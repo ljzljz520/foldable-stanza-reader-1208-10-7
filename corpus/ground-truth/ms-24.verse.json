@@ -1,0 +1,79 @@
+{
+  "manuscript": "ms-24.verse",
+  "rawByteLength": 419,
+  "canonicalByteLength": 383,
+  "sha256": "c2c9b6a30aa8dfe7bd66537a9b49d5ac3293450a814e5eedb947ee96ceceef2a",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 141,
+      "lineCount": 6,
+      "lastChar": "！",
+      "text": "床明在光思窕\n举淑关洲床窕�\n子雎前窕是月！\n头月女�\n河月逑窕霜月地窈月：\n窕窕子鸠君望关河疑明！\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 141,
+      "canonicalEnd": 239,
+      "lineCount": 5,
+      "lastChar": "：",
+      "text": "低头河霜明望子\n雎床窈关：\n乡望洲逑。\n头关疑逑窕关洲？\n雎关举月床：\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 239,
+      "canonicalEnd": 383,
+      "lineCount": 6,
+      "lastChar": "�",
+      "text": "雎明雎之河窕\n思前君关是子雎雎逑疑，�\n逑关子窈逑床上洲淑！\n举低子关明光雎君举\n逑雎河！\n淑头月洲�\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 148,
+      "end": 153
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 153,
+      "end": 160
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 258,
+      "end": 263
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 263,
+      "end": 270
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 414,
+      "end": 419
+    }
+  ],
+  "splits": []
+}

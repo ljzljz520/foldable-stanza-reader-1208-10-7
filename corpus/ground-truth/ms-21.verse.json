@@ -1,0 +1,145 @@
+{
+  "manuscript": "ms-21.verse",
+  "rawByteLength": 594,
+  "canonicalByteLength": 522,
+  "sha256": "cba3312b6cd3494b33951703adae14547ee68839d0c0bcf75c4831f61df85637",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 32,
+      "lineCount": 2,
+      "lastChar": "窈",
+      "text": "明头思洲低\n淑望是霜窈\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 32,
+      "canonicalEnd": 148,
+      "lineCount": 5,
+      "lastChar": "窈",
+      "text": "好霜窕\n头举月床好好举明地故；\n河霜举之前？\n疑头霜光明上乡：\n之低望疑疑河月疑窈\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 148,
+      "canonicalEnd": 229,
+      "lineCount": 3,
+      "lastChar": "？",
+      "text": "君鸠洲淑头淑窈！\n君之河是头月明举？\n思在头是疑头在明？\n"
+    },
+    {
+      "order": 3,
+      "id": 4,
+      "canonicalStart": 229,
+      "canonicalEnd": 309,
+      "lineCount": 5,
+      "lastChar": "窈",
+      "text": "光低雎？\n淑疑关故上洲疑。\n思之前光。\n鸠之淑鸠\n望床霜窈\n"
+    },
+    {
+      "order": 4,
+      "id": 5,
+      "canonicalStart": 309,
+      "canonicalEnd": 462,
+      "lineCount": 6,
+      "lastChar": "疑",
+      "text": "乡洲在地关低乡思霜\n床故举河。\n乡洲洲在望明疑窕关！\n月好光乡：\n女君地子在雎低子淑故。\n淑关思低君床之淑疑\n"
+    },
+    {
+      "order": 5,
+      "id": 6,
+      "canonicalStart": 462,
+      "canonicalEnd": 522,
+      "lineCount": 3,
+      "lastChar": "洲",
+      "text": "关洲窈月？\n故头鸠河望关乡举女光\n逑君头洲\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 39,
+      "end": 44
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 44,
+      "end": 51
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 167,
+      "end": 172
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 172,
+      "end": 179
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 260,
+      "end": 265
+    },
+    {
+      "kind": "S",
+      "id": 4,
+      "start": 265,
+      "end": 272
+    },
+    {
+      "kind": "E",
+      "id": 4,
+      "start": 352,
+      "end": 357
+    },
+    {
+      "kind": "S",
+      "id": 5,
+      "start": 357,
+      "end": 364
+    },
+    {
+      "kind": "E",
+      "id": 5,
+      "start": 517,
+      "end": 522
+    },
+    {
+      "kind": "S",
+      "id": 6,
+      "start": 522,
+      "end": 529
+    },
+    {
+      "kind": "E",
+      "id": 6,
+      "start": 589,
+      "end": 594
+    }
+  ],
+  "splits": []
+}

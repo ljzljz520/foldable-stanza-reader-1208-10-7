@@ -1,0 +1,211 @@
+{
+  "manuscript": "ms-05.verse",
+  "rawByteLength": 903,
+  "canonicalByteLength": 795,
+  "sha256": "fd00df4410a5ac59c62bbeed4bc8d769e8ba73903066e34a3eb68ea32e28a350",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 70,
+      "lineCount": 4,
+      "lastChar": "前",
+      "text": "床望河：\n头上上疑君明月上\n好乡淑前：\n女之月河前\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 70,
+      "canonicalEnd": 171,
+      "lineCount": 5,
+      "lastChar": "，",
+      "text": "月头女逑光逑头窕是\n雎头举\n疑关举霜月窕；\n鸠疑上思之！\n头望月月前子，\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 171,
+      "canonicalEnd": 287,
+      "lineCount": 5,
+      "lastChar": "霜",
+      "text": "头望低关在月\n头前望望明河；\n光疑窕子逑床关头雎乡：\n疑前雎乡明君前窕淑？\n女淑霜\n"
+    },
+    {
+      "order": 3,
+      "id": 4,
+      "canonicalStart": 287,
+      "canonicalEnd": 419,
+      "lineCount": 6,
+      "lastChar": "月",
+      "text": "月窕是河在之低上，\n床鸠上上明淑头子。\n关窈疑逑关。\n子头关关：\n君低床月窕鸠地关明\n在君望月\n"
+    },
+    {
+      "order": 4,
+      "id": 5,
+      "canonicalStart": 419,
+      "canonicalEnd": 479,
+      "lineCount": 3,
+      "lastChar": "？",
+      "text": "洲低鸠？\n是月月月地光头子！\n窈洲低女在？\n"
+    },
+    {
+      "order": 5,
+      "id": 6,
+      "canonicalStart": 479,
+      "canonicalEnd": 592,
+      "lineCount": 5,
+      "lastChar": "，",
+      "text": "窕头子雎子前望床光霜\n窕淑在窈明，\n地鸠好举关\n淑鸠故窈低淑淑故关思\n河在床头，\n"
+    },
+    {
+      "order": 6,
+      "id": 7,
+      "canonicalStart": 592,
+      "canonicalEnd": 683,
+      "lineCount": 4,
+      "lastChar": "地",
+      "text": "关头光故逑是头头窕：\n鸠思在床故疑窕；\n低故之：\n低子床关君关地\n"
+    },
+    {
+      "order": 7,
+      "id": 8,
+      "canonicalStart": 683,
+      "canonicalEnd": 739,
+      "lineCount": 2,
+      "lastChar": "？",
+      "text": "举窈故君光地乡雎逑？\n关窈子举头疑窈？\n"
+    },
+    {
+      "order": 8,
+      "id": 9,
+      "canonicalStart": 739,
+      "canonicalEnd": 795,
+      "lineCount": 2,
+      "lastChar": "。",
+      "text": "逑疑淑是明疑光；\n河女故前前河低明鸠。\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 77,
+      "end": 82
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 82,
+      "end": 89
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 190,
+      "end": 195
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 195,
+      "end": 202
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 318,
+      "end": 323
+    },
+    {
+      "kind": "S",
+      "id": 4,
+      "start": 323,
+      "end": 330
+    },
+    {
+      "kind": "E",
+      "id": 4,
+      "start": 462,
+      "end": 467
+    },
+    {
+      "kind": "S",
+      "id": 5,
+      "start": 467,
+      "end": 474
+    },
+    {
+      "kind": "E",
+      "id": 5,
+      "start": 534,
+      "end": 539
+    },
+    {
+      "kind": "S",
+      "id": 6,
+      "start": 539,
+      "end": 546
+    },
+    {
+      "kind": "E",
+      "id": 6,
+      "start": 659,
+      "end": 664
+    },
+    {
+      "kind": "S",
+      "id": 7,
+      "start": 664,
+      "end": 671
+    },
+    {
+      "kind": "E",
+      "id": 7,
+      "start": 762,
+      "end": 767
+    },
+    {
+      "kind": "S",
+      "id": 8,
+      "start": 767,
+      "end": 774
+    },
+    {
+      "kind": "E",
+      "id": 8,
+      "start": 830,
+      "end": 835
+    },
+    {
+      "kind": "S",
+      "id": 9,
+      "start": 835,
+      "end": 842
+    },
+    {
+      "kind": "E",
+      "id": 9,
+      "start": 898,
+      "end": 903
+    }
+  ],
+  "splits": []
+}

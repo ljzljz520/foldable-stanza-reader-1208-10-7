@@ -1,0 +1,387 @@
+{
+  "manuscript": "ms-32.verse",
+  "rawByteLength": 1990,
+  "canonicalByteLength": 1778,
+  "sha256": "861324a16fff38b2e153ca5e318da2e9e6c0309c14b09251f23480288236ad65",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 79,
+      "lineCount": 4,
+      "lastChar": "？",
+      "text": "思疑关雎，\n在河光鸠乡？\n床月雎上\n关前窕望女子光光上？\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 79,
+      "canonicalEnd": 196,
+      "lineCount": 6,
+      "lastChar": "：",
+      "text": "关望逑；\n望光望地\n光上光霜河子好鸠鸠好；\n子关头前：\n上子头洲明上好\n雎望河在光：\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 196,
+      "canonicalEnd": 255,
+      "lineCount": 2,
+      "lastChar": "？",
+      "text": "明之逑床河故望�\n河之霜逑女光好鸠窈上？\n"
+    },
+    {
+      "order": 3,
+      "id": 4,
+      "canonicalStart": 255,
+      "canonicalEnd": 383,
+      "lineCount": 5,
+      "lastChar": "子",
+      "text": "头月思淑乡之故洲\n子月关疑故。\n君前子低地乡故床明关？�\n故头窈疑；\n低低洲地低头低光思子\n"
+    },
+    {
+      "order": 4,
+      "id": 5,
+      "canonicalStart": 383,
+      "canonicalEnd": 542,
+      "lineCount": 6,
+      "lastChar": "前",
+      "text": "在女霜关是女好疑上低：\n女思君举之疑\n女思月是是月上女举：�\n疑洲望！\n故雎地洲明在君。�\n淑举鸠淑举故君头头前\n"
+    },
+    {
+      "order": 5,
+      "id": 6,
+      "canonicalStart": 542,
+      "canonicalEnd": 692,
+      "lineCount": 6,
+      "lastChar": "�",
+      "text": "之头好思望月子床！\n好关头月鸠疑乡鸠明地！\n地窈光逑洲，\n关关在上望思\n关之床月头\n乡头乡举关君之子在！�\n"
+    },
+    {
+      "order": 6,
+      "id": 7,
+      "canonicalStart": 692,
+      "canonicalEnd": 821,
+      "lineCount": 6,
+      "lastChar": "�",
+      "text": "君窕乡望头窕？�\n明女望霜疑头窈\n举地地头鸠逑？\n君月淑地！\n关月故明在\n明乡头地关床关月�\n"
+    },
+    {
+      "order": 7,
+      "id": 8,
+      "canonicalStart": 821,
+      "canonicalEnd": 900,
+      "lineCount": 4,
+      "lastChar": "洲",
+      "text": "洲窈头？\n洲霜关低低霜窕淑？\n举君光之低头！\n女举地前洲\n"
+    },
+    {
+      "order": 8,
+      "id": 9,
+      "canonicalStart": 900,
+      "canonicalEnd": 1016,
+      "lineCount": 5,
+      "lastChar": "！",
+      "text": "床疑好光思窕。\n女光疑君？\n头鸠霜头窈头思\n关疑淑关好故乡地故？\n关窈在逑明头故！\n"
+    },
+    {
+      "order": 9,
+      "id": 10,
+      "canonicalStart": 1016,
+      "canonicalEnd": 1113,
+      "lineCount": 4,
+      "lastChar": "�",
+      "text": "关低上子�\n女窈故思洲地疑头明头，\n洲低窕，\n女地低故女望故关河；�\n"
+    },
+    {
+      "order": 10,
+      "id": 11,
+      "canonicalStart": 1113,
+      "canonicalEnd": 1175,
+      "lineCount": 2,
+      "lastChar": "�",
+      "text": "疑淑窕明举关关淑雎�\n乡思举窈洲之洲疑，�\n"
+    },
+    {
+      "order": 11,
+      "id": 12,
+      "canonicalStart": 1175,
+      "canonicalEnd": 1225,
+      "lineCount": 2,
+      "lastChar": "；",
+      "text": "思洲河光上低之河鸠明：\n窈头是明；\n"
+    },
+    {
+      "order": 12,
+      "id": 13,
+      "canonicalStart": 1225,
+      "canonicalEnd": 1284,
+      "lineCount": 2,
+      "lastChar": "，",
+      "text": "光光明逑好地关淑\n月关雎乡床举月女鸠月，\n"
+    },
+    {
+      "order": 13,
+      "id": 14,
+      "canonicalStart": 1284,
+      "canonicalEnd": 1419,
+      "lineCount": 6,
+      "lastChar": "前",
+      "text": "乡望光乡！\n前窈低头河，\n明光好关明鸠，�\n河在雎女举：\n好思关上低鸠好鸠床�\n月鸠淑望举霜窈前\n"
+    },
+    {
+      "order": 14,
+      "id": 15,
+      "canonicalStart": 1419,
+      "canonicalEnd": 1542,
+      "lineCount": 6,
+      "lastChar": "。",
+      "text": "鸠淑是女窈！�\n疑雎月窈逑，\n关窕疑举\n洲头光窕君\n关头霜头故洲窕故\n河头地霜窈在女疑。\n"
+    },
+    {
+      "order": 15,
+      "id": 16,
+      "canonicalStart": 1542,
+      "canonicalEnd": 1652,
+      "lineCount": 5,
+      "lastChar": "窕",
+      "text": "窈在疑头鸠望子：\n窕淑乡之；\n头是头鸠河女好。\n思洲故窈思月\n头头是光乡鸠故窕\n"
+    },
+    {
+      "order": 16,
+      "id": 17,
+      "canonicalStart": 1652,
+      "canonicalEnd": 1778,
+      "lineCount": 6,
+      "lastChar": "；",
+      "text": "是君君明君关头君之低？\n君在故\n故关逑君洲疑�\n低明窕\n关之故乡前前故床！\n在月在地窈子；\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 86,
+      "end": 91
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 91,
+      "end": 98
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 215,
+      "end": 220
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 220,
+      "end": 227
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 286,
+      "end": 291
+    },
+    {
+      "kind": "S",
+      "id": 4,
+      "start": 291,
+      "end": 298
+    },
+    {
+      "kind": "E",
+      "id": 4,
+      "start": 426,
+      "end": 431
+    },
+    {
+      "kind": "S",
+      "id": 5,
+      "start": 431,
+      "end": 438
+    },
+    {
+      "kind": "E",
+      "id": 5,
+      "start": 597,
+      "end": 602
+    },
+    {
+      "kind": "S",
+      "id": 6,
+      "start": 602,
+      "end": 609
+    },
+    {
+      "kind": "E",
+      "id": 6,
+      "start": 759,
+      "end": 764
+    },
+    {
+      "kind": "S",
+      "id": 7,
+      "start": 764,
+      "end": 771
+    },
+    {
+      "kind": "E",
+      "id": 7,
+      "start": 900,
+      "end": 905
+    },
+    {
+      "kind": "S",
+      "id": 8,
+      "start": 905,
+      "end": 912
+    },
+    {
+      "kind": "E",
+      "id": 8,
+      "start": 991,
+      "end": 996
+    },
+    {
+      "kind": "S",
+      "id": 9,
+      "start": 996,
+      "end": 1003
+    },
+    {
+      "kind": "E",
+      "id": 9,
+      "start": 1119,
+      "end": 1124
+    },
+    {
+      "kind": "S",
+      "id": 10,
+      "start": 1124,
+      "end": 1132
+    },
+    {
+      "kind": "E",
+      "id": 10,
+      "start": 1229,
+      "end": 1234
+    },
+    {
+      "kind": "S",
+      "id": 11,
+      "start": 1234,
+      "end": 1242
+    },
+    {
+      "kind": "E",
+      "id": 11,
+      "start": 1304,
+      "end": 1309
+    },
+    {
+      "kind": "S",
+      "id": 12,
+      "start": 1309,
+      "end": 1317
+    },
+    {
+      "kind": "E",
+      "id": 12,
+      "start": 1367,
+      "end": 1372
+    },
+    {
+      "kind": "S",
+      "id": 13,
+      "start": 1372,
+      "end": 1380
+    },
+    {
+      "kind": "E",
+      "id": 13,
+      "start": 1439,
+      "end": 1444
+    },
+    {
+      "kind": "S",
+      "id": 14,
+      "start": 1444,
+      "end": 1452
+    },
+    {
+      "kind": "E",
+      "id": 14,
+      "start": 1587,
+      "end": 1592
+    },
+    {
+      "kind": "S",
+      "id": 15,
+      "start": 1592,
+      "end": 1600
+    },
+    {
+      "kind": "E",
+      "id": 15,
+      "start": 1723,
+      "end": 1728
+    },
+    {
+      "kind": "S",
+      "id": 16,
+      "start": 1728,
+      "end": 1736
+    },
+    {
+      "kind": "E",
+      "id": 16,
+      "start": 1846,
+      "end": 1851
+    },
+    {
+      "kind": "S",
+      "id": 17,
+      "start": 1851,
+      "end": 1859
+    },
+    {
+      "kind": "E",
+      "id": 17,
+      "start": 1985,
+      "end": 1990
+    }
+  ],
+  "splits": []
+}

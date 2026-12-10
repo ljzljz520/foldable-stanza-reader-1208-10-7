@@ -1,0 +1,16 @@
+{
+  "name": "folding-verse-reader",
+  "version": "1.0.0",
+  "description": "Interactive folding-verse reader with byte-exact streaming parsing and independent views",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "bench": "node --expose-gc benchmarks/perf.mjs",
+    "gen-corpus": "node tools/generate-corpus.mjs",
+    "serve-demo": "node tools/serve-demo.mjs"
+  },
+  "license": "MIT"
+}

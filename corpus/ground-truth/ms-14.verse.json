@@ -1,0 +1,101 @@
+{
+  "manuscript": "ms-14.verse",
+  "rawByteLength": 498,
+  "canonicalByteLength": 450,
+  "sha256": "c9c8624e3a5411fba0885815a1bc7a13acb59143271edf3e583b04a4f1195425",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 119,
+      "lineCount": 5,
+      "lastChar": "？",
+      "text": "关关窕霜。\n子月洲床低洲。\n女疑思雎故故月霜头女，\n窈鸠关！\n淑河关地光是月在在低？\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 119,
+      "canonicalEnd": 205,
+      "lineCount": 5,
+      "lastChar": "！",
+      "text": "逑洲鸠君。\n雎望霜\n上月子上地关故，\n光窈窈？\n霜之床是月地！\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 205,
+      "canonicalEnd": 349,
+      "lineCount": 6,
+      "lastChar": "之",
+      "text": "明头雎明好淑子乡鸠！\n月关前逑是\n关逑思君明君望女河\n光故之光\n河思关月头思前窕女淑！\n月逑河明思在之\n"
+    },
+    {
+      "order": 3,
+      "id": 4,
+      "canonicalStart": 349,
+      "canonicalEnd": 450,
+      "lineCount": 5,
+      "lastChar": "低",
+      "text": "窕子月明雎望：\n望之子子\n思月故明河前关\n床关洲之霜是\n月疑月窕子河在低\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 126,
+      "end": 131
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 131,
+      "end": 138
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 224,
+      "end": 229
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 229,
+      "end": 236
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 380,
+      "end": 385
+    },
+    {
+      "kind": "S",
+      "id": 4,
+      "start": 385,
+      "end": 392
+    },
+    {
+      "kind": "E",
+      "id": 4,
+      "start": 493,
+      "end": 498
+    }
+  ],
+  "splits": []
+}

@@ -1,0 +1,101 @@
+{
+  "manuscript": "ms-20.verse",
+  "rawByteLength": 514,
+  "canonicalByteLength": 466,
+  "sha256": "31fffd32037fc4d150eb76678b4eedbb56db78ed4dbe14fb0e6a574a77732189",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 113,
+      "lineCount": 5,
+      "lastChar": "思",
+      "text": "举乡思头，\n低上思之河？�\n好是思月之举举女：\n光窕霜乡关雎河乡光雎；\n君雎关思\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 113,
+      "canonicalEnd": 266,
+      "lineCount": 6,
+      "lastChar": "月",
+      "text": "窈乡窈在君床关河好；�\n君是明霜之光望低；\n河鸠乡月明月。\n头洲上；\n明光霜床前窕月之窕。\n头前洲关月光好月\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 266,
+      "canonicalEnd": 322,
+      "lineCount": 2,
+      "lastChar": "�",
+      "text": "好床鸠逑故之霜；\n故望子关月霜光女；�\n"
+    },
+    {
+      "order": 3,
+      "id": 4,
+      "canonicalStart": 322,
+      "canonicalEnd": 466,
+      "lineCount": 6,
+      "lastChar": "光",
+      "text": "好床好明望君之举光\n月窈举低洲\n河之地之雎逑低窈。�\n望头地逑月洲\n明月是关关！\n在雎关地窕关鸠举淑光\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 120,
+      "end": 125
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 125,
+      "end": 132
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 285,
+      "end": 290
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 290,
+      "end": 297
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 353,
+      "end": 358
+    },
+    {
+      "kind": "S",
+      "id": 4,
+      "start": 358,
+      "end": 365
+    },
+    {
+      "kind": "E",
+      "id": 4,
+      "start": 509,
+      "end": 514
+    }
+  ],
+  "splits": []
+}

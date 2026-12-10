@@ -1,0 +1,79 @@
+{
+  "manuscript": "ms-02.verse",
+  "rawByteLength": 232,
+  "canonicalByteLength": 196,
+  "sha256": "3c33bcd546e7d929ec6316741ceba936d108402fd73f2ce0bcdc8e29c351609e",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 86,
+      "lineCount": 5,
+      "lastChar": "地",
+      "text": "在窕子君光疑之低低\n明疑头君！\n前明窕\n月关之明月\n举上前明地\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 86,
+      "canonicalEnd": 149,
+      "lineCount": 3,
+      "lastChar": "举",
+      "text": "思明望头；\n思洲河低低思关；\n女明淑鸠关上举\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 149,
+      "canonicalEnd": 196,
+      "lineCount": 2,
+      "lastChar": "。",
+      "text": "乡逑月女鸠关窕窈\n在窈逑上关淑。\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 93,
+      "end": 98
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 98,
+      "end": 105
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 168,
+      "end": 173
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 173,
+      "end": 180
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 227,
+      "end": 232
+    }
+  ],
+  "splits": []
+}

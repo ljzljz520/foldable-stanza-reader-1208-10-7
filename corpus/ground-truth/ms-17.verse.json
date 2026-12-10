@@ -1,0 +1,123 @@
+{
+  "manuscript": "ms-17.verse",
+  "rawByteLength": 508,
+  "canonicalByteLength": 448,
+  "sha256": "4495fcf820f44493736819504a454585c2c62db115bc46b292c1419caaf19ee4",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 147,
+      "lineCount": 6,
+      "lastChar": "，",
+      "text": "床淑明好明君。\n好在好望故床\n故床在举鸠头窕鸠君\n疑床疑头洲窕关月之。\n月霜关头月，\n雎关在在之关是鸠，\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 147,
+      "canonicalEnd": 204,
+      "lineCount": 3,
+      "lastChar": "：",
+      "text": "明月故逑好在女前举\n是明明窕河\n之是逑：\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 204,
+      "canonicalEnd": 322,
+      "lineCount": 4,
+      "lastChar": "头",
+      "text": "鸠前望故逑望床子女鸠：\n疑乡女好女头前洲\n窈头好河之鸠前上在\n洲霜故窈淑地疑床光头\n"
+    },
+    {
+      "order": 3,
+      "id": 4,
+      "canonicalStart": 322,
+      "canonicalEnd": 382,
+      "lineCount": 3,
+      "lastChar": "明",
+      "text": "月关鸠乡望头地。\n窈光思之\n鸠地逑明低光明\n"
+    },
+    {
+      "order": 4,
+      "id": 5,
+      "canonicalStart": 382,
+      "canonicalEnd": 448,
+      "lineCount": 3,
+      "lastChar": "；",
+      "text": "女之望洲淑！\n淑乡霜乡关月淑是关雎：\n思头举；\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 154,
+      "end": 159
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 159,
+      "end": 166
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 223,
+      "end": 228
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 228,
+      "end": 235
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 353,
+      "end": 358
+    },
+    {
+      "kind": "S",
+      "id": 4,
+      "start": 358,
+      "end": 365
+    },
+    {
+      "kind": "E",
+      "id": 4,
+      "start": 425,
+      "end": 430
+    },
+    {
+      "kind": "S",
+      "id": 5,
+      "start": 430,
+      "end": 437
+    },
+    {
+      "kind": "E",
+      "id": 5,
+      "start": 503,
+      "end": 508
+    }
+  ],
+  "splits": []
+}

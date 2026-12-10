@@ -1,0 +1,211 @@
+{
+  "manuscript": "ms-06.verse",
+  "rawByteLength": 793,
+  "canonicalByteLength": 685,
+  "sha256": "0c3008968cf24cecf794c8626c2aab499d80b3f504898af3d7e88ca43e261bb0",
+  "proofreadStanzaOrder": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "stanzas": [
+    {
+      "order": 0,
+      "id": 1,
+      "canonicalStart": 0,
+      "canonicalEnd": 75,
+      "lineCount": 3,
+      "lastChar": "头",
+      "text": "月窕在望上君故窕举之？\n故关淑窕关霜；\n窈霜窈举关头\n"
+    },
+    {
+      "order": 1,
+      "id": 2,
+      "canonicalStart": 75,
+      "canonicalEnd": 122,
+      "lineCount": 2,
+      "lastChar": "关",
+      "text": "子窕在好之好女举窕窕\n窕好明女关\n"
+    },
+    {
+      "order": 2,
+      "id": 3,
+      "canonicalStart": 122,
+      "canonicalEnd": 213,
+      "lineCount": 4,
+      "lastChar": "逑",
+      "text": "君河霜霜\n女地月好故霜明之月光\n子举上低在。\n是是头霜前上头窕逑\n"
+    },
+    {
+      "order": 3,
+      "id": 4,
+      "canonicalStart": 213,
+      "canonicalEnd": 326,
+      "lineCount": 5,
+      "lastChar": "洲",
+      "text": "举乡霜在雎。\n低河君前子霜；\n君乡前霜关是窕窈之\n上低疑低鸠疑是明\n明故举逑明洲\n"
+    },
+    {
+      "order": 4,
+      "id": 5,
+      "canonicalStart": 326,
+      "canonicalEnd": 393,
+      "lineCount": 4,
+      "lastChar": "逑",
+      "text": "明床明！\n望好光！\n淑窕是雎故女在故明低\n鸠上逑\n"
+    },
+    {
+      "order": 5,
+      "id": 6,
+      "canonicalStart": 393,
+      "canonicalEnd": 440,
+      "lineCount": 2,
+      "lastChar": "好",
+      "text": "明故好关：\n月光霜乡低君望窕地好\n"
+    },
+    {
+      "order": 6,
+      "id": 7,
+      "canonicalStart": 440,
+      "canonicalEnd": 512,
+      "lineCount": 3,
+      "lastChar": "：",
+      "text": "低子地床月霜前逑？\n疑窕河窈是思是明前\n头月前关：\n"
+    },
+    {
+      "order": 7,
+      "id": 8,
+      "canonicalStart": 512,
+      "canonicalEnd": 641,
+      "lineCount": 6,
+      "lastChar": "雎",
+      "text": "关窈关。\n头洲在头乡头光是：\n是是河是明疑；\n淑望明月鸠子好洲床\n头故低君子：\n雎月上地雎雎\n"
+    },
+    {
+      "order": 8,
+      "id": 9,
+      "canonicalStart": 641,
+      "canonicalEnd": 685,
+      "lineCount": 2,
+      "lastChar": "；",
+      "text": "河关低在君\n月头上月地举君窕；\n"
+    }
+  ],
+  "rawMarkers": [
+    {
+      "kind": "S",
+      "id": 1,
+      "start": 0,
+      "end": 7
+    },
+    {
+      "kind": "E",
+      "id": 1,
+      "start": 82,
+      "end": 87
+    },
+    {
+      "kind": "S",
+      "id": 2,
+      "start": 87,
+      "end": 94
+    },
+    {
+      "kind": "E",
+      "id": 2,
+      "start": 141,
+      "end": 146
+    },
+    {
+      "kind": "S",
+      "id": 3,
+      "start": 146,
+      "end": 153
+    },
+    {
+      "kind": "E",
+      "id": 3,
+      "start": 244,
+      "end": 249
+    },
+    {
+      "kind": "S",
+      "id": 4,
+      "start": 249,
+      "end": 256
+    },
+    {
+      "kind": "E",
+      "id": 4,
+      "start": 369,
+      "end": 374
+    },
+    {
+      "kind": "S",
+      "id": 5,
+      "start": 374,
+      "end": 381
+    },
+    {
+      "kind": "E",
+      "id": 5,
+      "start": 448,
+      "end": 453
+    },
+    {
+      "kind": "S",
+      "id": 6,
+      "start": 453,
+      "end": 460
+    },
+    {
+      "kind": "E",
+      "id": 6,
+      "start": 507,
+      "end": 512
+    },
+    {
+      "kind": "S",
+      "id": 7,
+      "start": 512,
+      "end": 519
+    },
+    {
+      "kind": "E",
+      "id": 7,
+      "start": 591,
+      "end": 596
+    },
+    {
+      "kind": "S",
+      "id": 8,
+      "start": 596,
+      "end": 603
+    },
+    {
+      "kind": "E",
+      "id": 8,
+      "start": 732,
+      "end": 737
+    },
+    {
+      "kind": "S",
+      "id": 9,
+      "start": 737,
+      "end": 744
+    },
+    {
+      "kind": "E",
+      "id": 9,
+      "start": 788,
+      "end": 793
+    }
+  ],
+  "splits": []
+}
